@@ -259,7 +259,7 @@
           <button onclick="setLanguage('en')" id="btn-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition">EN</button>
         </div>
 
-        <button onclick="openCloudConfigModal()" id="cloud-header-btn" class="hidden lg:flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-200 transition">
+        <button onclick="openCloudConfigModal()" id="cloud-header-btn" class="hidden items-center gap-2 px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-200 transition">
           <span id="cloud-indicator-dot" class="w-2 h-2 rounded-full bg-amber-400"></span>
           <span id="cloud-status-label">تخزين محلي / ربط API</span>
         </button>
@@ -312,7 +312,7 @@
               <i data-lucide="layout-grid" class="w-4 h-4"></i>
               <span data-i18n="hero_cta_services">افتح نافذة الخدمات الشاملة</span>
             </button>
-            <button onclick="openCloudConfigModal()" class="px-5 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-extrabold text-sm flex items-center gap-2 transition">
+            <button onclick="openCloudConfigModal()" class="hidden px-5 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-extrabold text-sm items-center gap-2 transition">
               <i data-lucide="server" class="w-4 h-4 text-emerald-400"></i>
               <span>إعدادات الخادم السحابي (Supabase / API)</span>
             </button>
@@ -438,7 +438,7 @@
               الوضع الحالي: <strong>معاينة وطباعة محلية مباشرة</strong>. لفرض قفل الاشتراكات المدفوعة وتفعيل الدفع الآلي (Chargily / SATIM)، اربط عنوان <code>API_BASE_URL</code> في إعدادات الخادم السحابي.
             </p>
           </div>
-          <button onclick="openCloudConfigModal()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold shrink-0">
+          <button onclick="openCloudConfigModal()" class="hidden px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold shrink-0">
             ربط الخادم الخلفي (API)
           </button>
         </div>
