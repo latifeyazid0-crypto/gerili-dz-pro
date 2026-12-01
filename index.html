@@ -1,0 +1,2898 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gérili.dz Pro — المنصة الجزائرية للتسيير الرقمي والقانوني والمحاسبي</title>
+  <meta name="description" content="منصة Gérili.dz Pro: نظام ERP جزائري متكامل لتوليد العقود القانونية (قانون 90-11)، كشوف الرواتب CNAS/IRG، التصريح الجبائي G50، فحص أرشيف DLG Comptaz، الفوترة التجارية، والبوانتاج الذكي QR." />
+  <meta property="og:title" content="Gérili.dz Pro — المنصة الجزائرية للتسيير الرقمي والقانوني والمحاسبي" />
+  <meta property="og:description" content="نظام ERP متكامل للمؤسسات والتجار في الجزائر: العقود، الرواتب، G50، الفواتير، والبوانتاج." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23dc2626'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900' font-size='38'%3EG%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --doc-accent-color: #0f172a;
+      --doc-border-color: #0f172a;
+      --doc-border-style: solid;
+    }
+    body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    body.lang-ltr {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+    }
+
+    /* ==================== تحسين شامل للوضع الليلي وتباين الأيقونات ==================== */
+    body.dark-mode {
+      background-color: #080c14;
+      color: #f1f5f9;
+    }
+    body.dark-mode .glass-card {
+      background: rgba(15, 23, 42, 0.96);
+      border-color: rgba(51, 65, 85, 0.9);
+      color: #f1f5f9;
+    }
+    body.dark-mode .bg-white {
+      background-color: #0f172a !important;
+      color: #f1f5f9 !important;
+    }
+    body.dark-mode .bg-slate-50,
+    body.dark-mode .bg-slate-100 {
+      background-color: #1e293b !important;
+      color: #f1f5f9 !important;
+    }
+    body.dark-mode .plan-card-pro {
+      background: linear-gradient(180deg, rgba(127, 29, 29, 0.28) 0%, #0f172a 100%) !important;
+      border-color: #ef4444 !important;
+    }
+    body.dark-mode .bg-teal-50 {
+      background-color: rgba(19, 78, 74, 0.35) !important;
+      border-color: #0d9488 !important;
+      color: #ccfbf1 !important;
+    }
+    body.dark-mode .bg-amber-50 {
+      background-color: rgba(120, 53, 15, 0.35) !important;
+      border-color: #d97706 !important;
+      color: #fef3c7 !important;
+    }
+    body.dark-mode .bg-indigo-50\/70 {
+      background-color: rgba(49, 46, 129, 0.35) !important;
+      border-color: #6366f1 !important;
+      color: #e0e7ff !important;
+    }
+    body.dark-mode .service-icon-badge {
+      background-color: #1e293b !important;
+      border: 1px solid #334155 !important;
+    }
+    body.dark-mode .bg-red-50,
+    body.dark-mode .bg-sky-50,
+    body.dark-mode .bg-purple-50 {
+      background-color: rgba(30, 41, 59, 0.85) !important;
+    }
+    body.dark-mode .text-slate-900,
+    body.dark-mode .text-slate-800 {
+      color: #f8fafc !important;
+    }
+    body.dark-mode .text-slate-700,
+    body.dark-mode .text-slate-600,
+    body.dark-mode .text-slate-500 {
+      color: #cbd5e1 !important;
+    }
+    body.dark-mode .text-teal-900,
+    body.dark-mode .text-teal-800 {
+      color: #99f6e4 !important;
+    }
+    body.dark-mode .text-amber-950,
+    body.dark-mode .text-amber-900 {
+      color: #fde68a !important;
+    }
+    body.dark-mode .text-indigo-950,
+    body.dark-mode .text-indigo-800 {
+      color: #c7d2fe !important;
+    }
+    body.dark-mode .border-slate-200,
+    body.dark-mode .border-slate-300 {
+      border-color: #334155 !important;
+    }
+    body.dark-mode input,
+    body.dark-mode select,
+    body.dark-mode textarea {
+      background-color: #0b1120 !important;
+      color: #f8fafc !important;
+      border-color: #475569 !important;
+    }
+
+    /* الحفاظ على بياض أوراق الطباعة A4 وتطبيق الألوان المخصصة للوثائق */
+    .a4-preview-box {
+      color-scheme: light;
+    }
+    body.dark-mode .a4-preview-box {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+    }
+    body.dark-mode .a4-preview-box .bg-slate-50 {
+      background-color: #f8fafc !important;
+    }
+    body.dark-mode .a4-preview-box .bg-red-50\/50 {
+      background-color: #fef2f2 !important;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.97);
+      border: 1px solid rgba(226, 232, 240, 0.95);
+      box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+    }
+
+    /* تنسيق أوراق A4 والإطارات المخصصة */
+    .a4-preview-box {
+      width: 100%;
+      max-width: 794px;
+      margin: 0 auto;
+      background: #ffffff;
+      color: #0f172a;
+      border-width: 2px;
+      border-style: var(--doc-border-style);
+      border-color: var(--doc-border-color);
+      box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.14);
+      position: relative;
+    }
+    .doc-themed-header {
+      border-bottom-width: 2px;
+      border-bottom-style: var(--doc-border-style);
+      border-bottom-color: var(--doc-border-color);
+    }
+    .doc-themed-bg {
+      background-color: var(--doc-accent-color) !important;
+      color: #ffffff !important;
+    }
+    .doc-themed-bg * {
+      color: #ffffff !important;
+      background-color: transparent !important;
+    }
+    .doc-themed-text {
+      color: var(--doc-accent-color) !important;
+    }
+    .doc-themed-border {
+      border-color: var(--doc-border-color) !important;
+      border-style: var(--doc-border-style) !important;
+    }
+
+    /* ضبط حاوية QR لتكون مربعة تماماً لصورة واحدة فقط بدون تكرار أو تمدد */
+    .qr-tight-frame {
+      display: inline-block !important;
+      width: fit-content !important;
+      height: fit-content !important;
+      line-height: 0 !important;
+      padding: 6px !important;
+      background: #ffffff !important;
+      border-width: 2px;
+      border-style: var(--doc-border-style);
+      border-color: var(--doc-border-color);
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .qr-tight-frame img {
+      display: block !important;
+      box-sizing: content-box !important;
+      margin: 0 !important;
+      max-width: none !important;
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 10mm;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        color-scheme: light !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        height: auto !important;
+      }
+      body > *:not(#print-isolation-stage) {
+        display: none !important;
+      }
+      #print-isolation-stage {
+        display: block !important;
+        position: static !important;
+        width: 100% !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 auto !important;
+      }
+      #print-isolation-stage .a4-preview-box {
+        box-shadow: none !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col pb-16 md:pb-0">
+
+  <!-- ==================== الشريط العلوي الاحترافي ==================== -->
+  <header class="sticky top-0 z-40 bg-slate-950 text-white border-b border-slate-800 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div onclick="switchTab('tab-home')" title="العودة إلى الرئيسية" class="flex items-center gap-3 cursor-pointer select-none group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-800 flex items-center justify-center font-black text-xl shadow-md shadow-red-900/40 group-hover:scale-105 transition">
+          G
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-black text-lg tracking-tight group-hover:text-red-400 transition">Gérili<span class="text-red-500">.dz</span></span>
+            <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30">PRO ERP</span>
+          </div>
+          <p id="header-tagline" class="text-[11px] text-slate-400 hidden sm:block">اتهنى من الورق وخليها علينا 🇩🇿</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <button onclick="toggleDarkMode()" id="theme-toggle-btn" title="تبديل الوضع الليلي / النهاري" class="flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-amber-400 transition text-xs font-bold">
+          <i data-lucide="moon" id="theme-icon-moon" class="w-4 h-4"></i>
+          <i data-lucide="sun" id="theme-icon-sun" class="w-4 h-4 hidden"></i>
+          <span id="theme-label-text" class="hidden sm:inline text-slate-200">ليلي</span>
+        </button>
+
+        <button onclick="openServicesLauncher()" class="flex items-center gap-2 px-3 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs sm:text-sm font-bold shadow-md transition">
+          <i data-lucide="layout-grid" class="w-4 h-4"></i>
+          <span data-i18n="nav_services">مركز الخدمات</span>
+        </button>
+
+        <div class="flex items-center bg-slate-900 border border-slate-700 rounded-xl p-1 text-xs font-bold">
+          <button onclick="setLanguage('ar')" id="btn-lang-ar" class="px-2 py-1 rounded-lg bg-red-600 text-white transition">عربي</button>
+          <button onclick="setLanguage('fr')" id="btn-lang-fr" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition">FR</button>
+          <button onclick="setLanguage('en')" id="btn-lang-en" class="px-2 py-1 rounded-lg text-slate-300 hover:text-white transition">EN</button>
+        </div>
+
+        <button onclick="openCloudConfigModal()" id="cloud-header-btn" class="hidden lg:flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-200 transition">
+          <span id="cloud-indicator-dot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+          <span id="cloud-status-label">تخزين محلي / ربط API</span>
+        </button>
+
+        <button onclick="switchTab('tab-plans')" id="plan-badge-btn" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 text-xs font-extrabold transition">
+          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          <span id="current-plan-label">معاينة وتوليد محلي</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== شريط مسار التنقل (Breadcrumb) ==================== -->
+  <div id="breadcrumb-bar" class="hidden bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between text-xs">
+      <div class="flex items-center gap-2 font-bold text-slate-600">
+        <button onclick="switchTab('tab-home')" class="flex items-center gap-1 text-red-600 hover:underline">
+          <i data-lucide="home" class="w-3.5 h-3.5"></i>
+          <span data-i18n="nav_home">الرئيسية</span>
+        </button>
+        <span>/</span>
+        <span id="breadcrumb-current-title" class="text-slate-900 font-extrabold">القسم الحالي</span>
+      </div>
+      <button onclick="openServicesLauncher()" class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold transition">
+        <i data-lucide="grid" class="w-3.5 h-3.5"></i>
+        <span data-i18n="switch_module">تبديل النافذة</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== المحتوى الرئيسي للمنصة ==================== -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- ==================== 0. الصفحة الرئيسية ==================== -->
+    <section id="tab-home" class="app-tab space-y-6">
+      <div class="rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-rose-950 text-white p-6 sm:p-10 shadow-xl border border-slate-800 relative overflow-hidden">
+        <div class="max-w-3xl space-y-4 relative z-10">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/20 border border-red-500/30 text-red-300 text-xs font-extrabold">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span data-i18n="hero_badge">نظام ERP متكامل: قانون 90-11 • CNAS • G50 • محلل DLG/NSCF ZIP • الفوترة</span>
+          </div>
+          <h1 id="hero-title" class="text-2xl sm:text-4xl font-black leading-tight">
+            ودّع فوضى الورق ومخاطر النزاعات العمالية والجبائية في مؤسستك
+          </h1>
+          <p id="hero-subtitle" class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            محرك معالجة فوري لتوليد العقود القانونية، حساب الرواتب CNAS/IRG، تحضير التصريح الجبائي G50، وفحص أرشيف المحاسبة DLG Comptaz (.zip)، مع تحكم كامل في ألوان وإطارات الوثائق الرسمية.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button onclick="openServicesLauncher()" class="px-5 py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-sm shadow-lg shadow-red-900/40 flex items-center gap-2 transition">
+              <i data-lucide="layout-grid" class="w-4 h-4"></i>
+              <span data-i18n="hero_cta_services">افتح نافذة الخدمات الشاملة</span>
+            </button>
+            <button onclick="openCloudConfigModal()" class="px-5 py-3 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-extrabold text-sm flex items-center gap-2 transition">
+              <i data-lucide="server" class="w-4 h-4 text-emerald-400"></i>
+              <span>إعدادات الخادم السحابي (Supabase / API)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- أداة النسخ الاحتياطي واستعادة البيانات الفورية -->
+      <div class="glass-card rounded-3xl p-5 flex flex-wrap items-center justify-between gap-4 border-r-4 border-r-slate-800">
+        <div class="space-y-1">
+          <h3 class="font-black text-sm text-slate-900 flex items-center gap-2">
+            <i data-lucide="hard-drive-download" class="w-4 h-4 text-red-600"></i>
+            <span>النسخ الاحتياطي ونقل بيانات المؤسسة (Backup & Restore)</span>
+          </h3>
+          <p class="text-xs text-slate-500">احفظ نسخة كاملة من بيانات مؤسستك، عمالك، وفواتيرك في ملف آمن أو استعدها على هاتف أو حاسوب آخر.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <button onclick="exportFullBackupJSON()" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold flex items-center gap-1.5 transition">
+            <i data-lucide="download" class="w-4 h-4 text-emerald-400"></i>
+            <span>تصدير نسخة احتياطية (.JSON)</span>
+          </button>
+          <label class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold flex items-center gap-1.5 cursor-pointer border border-slate-300 transition">
+            <i data-lucide="upload" class="w-4 h-4 text-red-600"></i>
+            <span>استعادة نسخة محفوظة</span>
+            <input type="file" accept=".json" onchange="importFullBackupJSON(event)" class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <!-- إحصائيات سريعة حية -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-xl service-icon-badge bg-red-50 text-red-500 flex items-center justify-center"><i data-lucide="users" class="w-5 h-5"></i></div>
+          <div>
+            <p class="text-xs text-slate-500 font-bold">العمال المسجلون</p>
+            <p id="stat-emp-count" class="text-xl font-black text-slate-900">0</p>
+          </div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-xl service-icon-badge bg-amber-50 text-amber-500 flex items-center justify-center"><i data-lucide="receipt" class="w-5 h-5"></i></div>
+          <div>
+            <p class="text-xs text-slate-500 font-bold">الفواتير المحفوظة</p>
+            <p id="stat-inv-count" class="text-xl font-black text-slate-900">0</p>
+          </div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-xl service-icon-badge bg-emerald-50 text-emerald-500 flex items-center justify-center"><i data-lucide="file-check-2" class="w-5 h-5"></i></div>
+          <div>
+            <p class="text-xs text-slate-500 font-bold">النماذج القانونية</p>
+            <p class="text-xl font-black text-slate-900">15 عقداً</p>
+          </div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-xl service-icon-badge bg-purple-50 text-purple-500 flex items-center justify-center"><i data-lucide="qr-code" class="w-5 h-5"></i></div>
+          <div>
+            <p class="text-xs text-slate-500 font-bold">رموز QR والتحقق</p>
+            <p class="text-xl font-black text-slate-900">نشط</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- شبكة بطاقات الخدمات المنظمة -->
+      <div class="space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 id="services-grid-title" data-i18n="services_grid_title" class="text-lg font-black text-slate-900">الأقسام والخدمات المتاحة</h2>
+          <button onclick="openServicesLauncher()" data-i18n="view_all_launcher" class="text-xs font-extrabold text-red-500 hover:underline">عرض في نافذة شاملة ←</button>
+        </div>
+        <div id="home-services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </div>
+
+      <!-- بطاقتا الوصول السريع لهوية المؤسسة واللوغو وسجل العمال -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="glass-card rounded-3xl p-5 flex items-center justify-between gap-4 border-r-4 border-r-red-600">
+          <div class="flex items-center gap-3.5">
+            <img id="home-comp-logo-preview" src="" alt="Logo" class="w-12 h-12 rounded-2xl object-contain border border-slate-200 bg-white hidden" />
+            <div>
+              <span class="text-[10px] font-extrabold uppercase text-red-500">بطاقة الهوية واللوغو</span>
+              <h3 id="home-comp-name-display" class="font-black text-sm text-slate-900">أدخل اسم مؤسستك من بطاقة الهوية</h3>
+              <p id="home-comp-meta-display" class="text-[11px] font-mono text-slate-500 mt-0.5">RC: — | NIF: — | Art: —</p>
+            </div>
+          </div>
+          <button onclick="switchTab('tab-plans')" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold shrink-0 border border-slate-700">
+            إعداد الهوية واللوغو
+          </button>
+        </div>
+
+        <div class="glass-card rounded-3xl p-5 flex items-center justify-between gap-4 border-r-4 border-r-emerald-600">
+          <div>
+            <span class="text-[10px] font-extrabold uppercase text-emerald-500">قاعدة بيانات الموارد البشرية</span>
+            <h3 class="font-black text-sm text-slate-900">سجل العمال الكامل (الهوية، CNAS، العقود والأجور)</h3>
+            <p class="text-[11px] text-slate-500 mt-0.5">يُربط تلقائياً مع كافة العقود الـ 15 وكشوف الرواتب والبوانتاج</p>
+          </div>
+          <button onclick="switchTab('tab-employees')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shrink-0">
+            إدارة العمال
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 1. الاشتراكات السحابية وهوية المؤسسة ==================== -->
+    <section id="tab-plans" class="app-tab hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-4">
+          <div>
+            <h2 class="text-xl font-black text-slate-900">1. هوية المؤسسة، الباقات، والتحقق السحابي من الاشتراك</h2>
+            <p class="text-xs text-slate-500 mt-1">
+              يتم التحقق من التراخيص والدفع عبر واجهة الخادم الخلفي (<code>Backend Verification API</code>) لضمان الأمان وعدم التلاعب.
+            </p>
+          </div>
+          <div class="flex items-center gap-2 bg-slate-100 p-2 rounded-2xl border border-slate-200">
+            <input type="text" id="activation-code-input" placeholder="مفتاح الترخيص السحابي (License Key)" class="px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold uppercase w-60 focus:outline-none" />
+            <button onclick="verifyLicenseWithServer()" id="btn-verify-license" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition">تحقق عبر الخادم</button>
+          </div>
+        </div>
+
+        <div id="server-license-notice" class="rounded-2xl p-4 bg-slate-50 border border-slate-200 text-xs flex flex-wrap items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="font-extrabold text-slate-900 flex items-center gap-1.5">
+              <i data-lucide="lock" class="w-4 h-4 text-indigo-400"></i>
+              <span>حالة طبقة المصادقة والدفع (Server-Side Security):</span>
+            </p>
+            <p id="server-license-status-text" class="text-slate-600">
+              الوضع الحالي: <strong>معاينة وطباعة محلية مباشرة</strong>. لفرض قفل الاشتراكات المدفوعة وتفعيل الدفع الآلي (Chargily / SATIM)، اربط عنوان <code>API_BASE_URL</code> في إعدادات الخادم السحابي.
+            </p>
+          </div>
+          <button onclick="openCloudConfigModal()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold shrink-0">
+            ربط الخادم الخلفي (API)
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="rounded-3xl border border-slate-200 p-6 bg-white flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase text-slate-500">
+                <i data-lucide="store" class="w-4 h-4 text-slate-400"></i>
+                <span>Starter • للمحلات والتجار</span>
+              </span>
+              <div class="text-3xl font-black text-slate-900">4,500 <span class="text-sm font-bold text-slate-500">دج / شهر</span></div>
+              <ul class="text-xs text-slate-600 space-y-2 pt-2">
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>طباعة العقود والوثائق الرسمية بـ QR</span></li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>المستشار القانوني الذكي 90-11</span></li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>الفواتير التجارية المبسطة</span></li>
+              </ul>
+            </div>
+            <button onclick="initiateServerPayment('Starter', 4500)" class="w-full py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white text-xs font-extrabold transition">طلب اشتراك Starter</button>
+          </div>
+
+          <div class="plan-card-pro rounded-3xl border-2 border-red-600 p-6 bg-gradient-to-b from-red-50/60 to-white flex flex-col justify-between space-y-4 relative shadow-lg">
+            <span class="absolute -top-3 left-5 px-3 py-0.5 rounded-full bg-red-600 text-white text-[10px] font-extrabold">الأكثر طلباً للمؤسسات</span>
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase text-red-500">
+                <i data-lucide="crown" class="w-4 h-4 text-red-500"></i>
+                <span>Pro • البديل الإداري الشامل</span>
+              </span>
+              <div class="text-3xl font-black text-slate-900">12,000 <span class="text-sm font-bold text-slate-500">دج / شهر</span></div>
+              <ul class="text-xs text-slate-700 space-y-2 pt-2">
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>العقود الـ 15 + كشوف الرواتب CNAS/IRG</span></li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>التصريح الجبائي G50 + الفوترة التجارية</span></li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>ملصق بوانتاج المحل QR وورقة الحضور الشهري</span></li>
+              </ul>
+            </div>
+            <button onclick="initiateServerPayment('Pro', 12000)" class="w-full py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white text-xs font-extrabold shadow-md transition">طلب اشتراك Pro</button>
+          </div>
+
+          <div class="rounded-3xl border border-amber-500/70 p-6 bg-white flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase text-amber-500">
+                <i data-lucide="building-2" class="w-4 h-4 text-amber-500"></i>
+                <span>Business • الشركات والمحاسبين</span>
+              </span>
+              <div class="text-3xl font-black text-slate-900">24,000 <span class="text-sm font-bold text-slate-500">دج / شهر</span></div>
+              <ul class="text-xs text-slate-600 space-y-2 pt-2">
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>كل مزايا Pro + قارئ أرشيف DLG Comptaz / NSCF</span></li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>ربط قواعد البيانات السحابية المتعددة</span></li>
+                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>أولوية التدخل والهيكلة الميدانية</span></li>
+              </ul>
+            </div>
+            <button onclick="initiateServerPayment('Business', 24000)" class="w-full py-3 rounded-2xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-extrabold transition">طلب اشتراك Business</button>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-4">
+          <h3 class="font-black text-sm text-slate-900 flex items-center gap-2">
+            <i data-lucide="building-2" class="w-4 h-4 text-red-500"></i>
+            <span>هوية المؤسسة الرسمية وشعارها (تُدرج آلياً في العقود والرواتب والفواتير و G50)</span>
+          </h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">اسم المؤسسة / التاجر</label>
+              <input type="text" id="comp-name" placeholder="مثال: EURL / SARL / مؤسسة..." oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">اسم المسيّر / صاحب المحل</label>
+              <input type="text" id="comp-manager" placeholder="الاسم واللقب للمسيّر" oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">العنوان الكامل والولاية</label>
+              <input type="text" id="comp-address" placeholder="الحي، البلدية، الولاية" oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">رقم السجل التجاري (RC)</label>
+              <input type="text" id="comp-rc" placeholder="رقم السجل التجاري" oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">الرقم الجبائي (NIF)</label>
+              <input type="text" id="comp-nif" placeholder="الرقم الجبائي 15 رقماً" oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">رقم المادة الجبائية (N° Article)</label>
+              <input type="text" id="comp-art" placeholder="رقم المادة الجبائية" oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">الرقم الإحصائي (NIS) / CNAS</label>
+              <input type="text" id="comp-nis" placeholder="NIS / رقم انخراط CNAS" oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">هاتف المؤسسة الرسمي</label>
+              <input type="text" id="comp-phone" placeholder="05XX XX XX XX" oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+            </div>
+            <div class="sm:col-span-2 lg:col-span-2">
+              <label class="block font-bold text-slate-700 mb-1">البنك ورقم الحساب البنكي / البريدي (RIB) للفواتير</label>
+              <input type="text" id="comp-rib" placeholder="مثال: BNA / CPA / BaridiMob RIB..." oninput="syncCompanyIdentity()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+            </div>
+            <div class="sm:col-span-2 lg:col-span-2 flex flex-wrap items-center justify-between gap-3 bg-white p-3 rounded-xl border border-slate-200">
+              <div class="flex items-center gap-3">
+                <img id="settings-logo-preview" src="" alt="Logo" class="w-11 h-11 rounded-xl object-contain border border-slate-200 hidden" />
+                <div>
+                  <label class="block font-extrabold text-slate-800">شعار المؤسسة الرسمي (Logo)</label>
+                  <p class="text-[11px] text-slate-500">يظهر في رأس كافة الوثائق المطبوعة.</p>
+                </div>
+              </div>
+              <input type="file" accept="image/*" onchange="handleCompanyLogoUpload(event)" class="text-xs px-3 py-1.5 rounded-xl border border-slate-300 bg-slate-50 font-semibold" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. العقود والوثائق القانونية الـ 15 + التحكم في الألوان والإطارات ==================== -->
+    <section id="tab-docs" class="app-tab hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-4 glass-card rounded-3xl p-5 space-y-4 h-fit">
+          <h2 class="font-black text-base text-slate-900 flex items-center gap-2">
+            <i data-lucide="file-text" class="w-5 h-5 text-red-500"></i>
+            <span>إعداد الوثيقة القانونية (قانون 90-11)</span>
+          </h2>
+
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">نوع الوثيقة / العقد (15 نموذجاً)</label>
+              <select id="doc-type-select" onchange="renderDocumentPreview()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-bold bg-white">
+                <option value="cdd_projet">1. عقد عمل محدد المدة للمشاريع والأوراش (12 مادة مفصلة)</option>
+                <option value="cdd">2. عقد عمل محدد المدة (CDD قياسي)</option>
+                <option value="cdi">3. عقد عمل غير محدد المدة (CDI)</option>
+                <option value="pv_install">4. محضر تنصيب عامل جديد (PV d'Installation)</option>
+                <option value="attestation">5. شهادة عمل رسمية (Attestation de Travail)</option>
+                <option value="certificat">6. شهادة تحرير / نهاية عمل (Certificat de Travail)</option>
+                <option value="mise_demeure_1">7. إعذار أول بسبب الغياب غير المبرر (Mise en Demeure 1)</option>
+                <option value="mise_demeure_2">8. إعذار ثانٍ ونهائي قبل الفصل (Mise en Demeure 2)</option>
+                <option value="convocation">9. استدعاء للمجلس التأديبي (المادة 73)</option>
+                <option value="licenciement">10. مقرر تسريح / فصل تأديبي قانوني</option>
+                <option value="conge">11. مقرر عطلة سنوية مدفوعة الأجر (Titre de Congé)</option>
+                <option value="ordre_mission">12. أمر بمهمة وتنقل (Ordre de Mission)</option>
+                <option value="engagement">13. التزام بالسرية والانضباط الداخلي</option>
+                <option value="solde">14. وصل تصفية كل الحسابات (Solde de Tout Compte)</option>
+                <option value="reglement">15. مستخرج القانون الداخلي للمؤسسة</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">اختر العامل المعني</label>
+              <select id="doc-employee-select" onchange="onSelectDocEmployee()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-bold bg-white"></select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">تاريخ البداية / التحرير</label>
+                <input type="date" id="doc-date" onchange="renderDocumentPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">نهاية العقد (اختياري)</label>
+                <input type="text" id="doc-end-date" placeholder="نهاية المشروع أو التاريخ" oninput="renderDocumentPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">مكان وتاريخ ميلاد العامل</label>
+                <input type="text" id="doc-emp-birth" placeholder="تاريخ ومكان الميلاد" oninput="this.dataset.manual='1'; renderDocumentPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">فترة التجربة (أيام / أشهر)</label>
+                <input type="text" id="doc-probation" value="ثلاثون (30) يوماً" oninput="renderDocumentPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">المشروع / الورشة (المادة 2 و 7)</label>
+              <input type="text" id="doc-reason" placeholder="اسم المشروع أو مبرر العقد..." oninput="renderDocumentPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">رقم عقد المشروع المرجعي</label>
+                <input type="text" id="doc-project-contract-ref" placeholder="عقد رقم..." oninput="renderDocumentPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">الهيئة القضائية المختصة</label>
+                <input type="text" id="doc-court" placeholder="محكمة..." oninput="renderDocumentPreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">ملاحظة أو مادة إضافية مخصصة</label>
+              <textarea id="doc-custom-note" rows="2" oninput="renderDocumentPreview()" placeholder="أضف أي شرط أو بند خاص ليظهر في الوثيقة فوراً..." class="w-full px-3 py-2 rounded-xl border border-slate-300"></textarea>
+            </div>
+
+            <!-- لوحة التحكم الكاملة في ألوان العقود والإطارات -->
+            <div class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="font-extrabold text-slate-900 flex items-center gap-1.5">
+                  <i data-lucide="palette" class="w-4 h-4 text-red-500"></i>
+                  <span>تخصيص ألوان العقد والإطارات (لكل الوثائق)</span>
+                </span>
+                <button type="button" onclick="resetDocumentTheme()" class="text-[10px] font-bold text-red-500 hover:underline">استعادة الافتراضي</button>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-600 mb-1">لون العقد والشارات</label>
+                  <input type="color" id="doc-accent-color-picker" value="#0f172a" oninput="updateDocumentTheme()" class="w-full h-9 rounded-lg cursor-pointer border border-slate-300 p-0.5" />
+                </div>
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-600 mb-1">لون الإطارات</label>
+                  <input type="color" id="doc-border-color-picker" value="#0f172a" oninput="updateDocumentTheme()" class="w-full h-9 rounded-lg cursor-pointer border border-slate-300 p-0.5" />
+                </div>
+                <div>
+                  <label class="block text-[10px] font-bold text-slate-600 mb-1">نمط الإطار</label>
+                  <select id="doc-border-style-select" onchange="updateDocumentTheme()" class="w-full h-9 px-2 rounded-lg border border-slate-300 font-bold text-[11px] bg-white">
+                    <option value="solid">خط متصل رسمي</option>
+                    <option value="double">إطار مزدوج كلاسيكي</option>
+                    <option value="dashed">إطار متقطع</option>
+                  </select>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <button type="button" onclick="applyPresetDocTheme('#0f172a','#0f172a','solid')" class="px-2 py-1 rounded-md bg-slate-900 text-white text-[10px] font-bold">كلاسيكي داكن</button>
+                <button type="button" onclick="applyPresetDocTheme('#991b1b','#991b1b','double')" class="px-2 py-1 rounded-md bg-red-800 text-white text-[10px] font-bold">أحمر ملكي مزدوج</button>
+                <button type="button" onclick="applyPresetDocTheme('#1e3a8a','#1e40af','double')" class="px-2 py-1 rounded-md bg-blue-900 text-white text-[10px] font-bold">أزرق إداري</button>
+                <button type="button" onclick="applyPresetDocTheme('#065f46','#047857','solid')" class="px-2 py-1 rounded-md bg-emerald-800 text-white text-[10px] font-bold">أخضر زمردي</button>
+              </div>
+            </div>
+
+            <button onclick="exportDirectPDF('doc-a4-sheet', 'Document_Officiel')" class="w-full py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs shadow-lg flex items-center justify-center gap-2 transition">
+              <i data-lucide="printer" class="w-4 h-4"></i>
+              <span data-i18n="btn_print_pdf">تحميل / طباعة PDF الرسمي بالختم و QR</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8">
+          <div id="doc-a4-sheet" class="a4-preview-box rounded-2xl p-6 sm:p-8 space-y-5">
+            <div class="doc-themed-header flex items-start justify-between pb-4 gap-4">
+              <div class="flex items-center gap-3">
+                <img id="doc-company-logo" src="" alt="Logo" class="w-14 h-14 object-contain rounded-xl border border-slate-200 hidden" />
+                <div>
+                  <h3 id="doc-comp-name" class="font-black text-base text-slate-900">اسم المؤسسة</h3>
+                  <p id="doc-comp-address" class="text-xs text-slate-600">عنوان المؤسسة</p>
+                  <p id="doc-comp-ids" class="text-[11px] font-mono text-slate-500">RC: — | NIF: — | Art: —</p>
+                </div>
+              </div>
+              <div class="text-left">
+                <span id="doc-ref-badge" class="doc-themed-bg inline-block px-2.5 py-1 rounded-lg font-mono text-[11px] font-bold">Réf N° : ____/DAF/2026</span>
+                <p id="doc-date-display" class="text-xs font-bold text-slate-600 mt-1"></p>
+              </div>
+            </div>
+
+            <div class="text-center py-1">
+              <h2 id="doc-main-title" class="doc-themed-text text-xl font-black underline underline-offset-8">عقد عمل محدد المدة (CDD)</h2>
+            </div>
+
+            <div id="doc-body-content" class="text-[13px] leading-7 text-slate-800 space-y-2.5 text-justify"></div>
+
+            <div class="pt-5 border-t border-slate-300 flex items-end justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div id="doc-qr-box" onclick="openQrVerifyFromCurrentDoc()" title="اضغط لعرض بيانات التشفير في QR" class="qr-tight-frame cursor-pointer"></div>
+                <div class="text-[10px] text-slate-500 max-w-[200px]">
+                  <p class="font-extrabold text-slate-800">وثيقة مرمّزة بـ QR تعريفي</p>
+                  <p>حرر من نسختين واحتفظ كل طرف بنسخة منه.</p>
+                </div>
+              </div>
+              <div class="flex items-end gap-6">
+                <div class="text-center space-y-3">
+                  <p class="text-xs font-extrabold text-slate-900">توقيع وبصمة الأجير</p>
+                  <div class="doc-themed-border w-28 h-14 border rounded-xl flex items-center justify-center text-[10px] text-slate-400">
+                    إمضاء وبصمة العامل
+                  </div>
+                </div>
+                <div class="text-center space-y-3">
+                  <p id="doc-sign-label" class="text-xs font-extrabold text-slate-900">توقيع وتأشيرة المستخدم</p>
+                  <div class="doc-themed-border w-36 h-14 border-2 border-dashed rounded-xl flex items-center justify-center text-[10px] font-black doc-themed-text rotate-[-3deg]">
+                    ختم وتأشيرة المؤسسة
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. كشوف الرواتب CNAS & IRG ==================== -->
+    <section id="tab-payroll" class="app-tab hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-4 glass-card rounded-3xl p-5 space-y-4 h-fit">
+          <h2 class="font-black text-base text-slate-900 flex items-center gap-2">
+            <i data-lucide="calculator" class="w-5 h-5 text-emerald-500"></i>
+            <span>حاسبة كشف الراتب الجزائري (CNAS / IRG)</span>
+          </h2>
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">العامل</label>
+              <select id="pay-emp-select" onchange="loadEmployeeToPayroll()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-bold bg-white"></select>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">الشهر / السنة</label>
+                <input type="month" id="pay-month" value="2026-11" onchange="calculatePayroll()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">أيام العمل الفعلية</label>
+                <input type="number" id="pay-days" value="26" min="1" max="30" oninput="calculatePayroll()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">الأجر القاعدي (دج)</label>
+                <input type="number" id="pay-base" value="45000" min="0" oninput="calculatePayroll()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">منحة الخبرة / المردودية</label>
+                <input type="number" id="pay-bonus" value="5000" min="0" oninput="calculatePayroll()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">منحة النقل (Panier/Transport)</label>
+                <input type="number" id="pay-transport" value="4000" min="0" oninput="calculatePayroll()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">اقتطاعات / غيابات (دج)</label>
+                <input type="number" id="pay-deduct" value="0" min="0" oninput="calculatePayroll()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+            </div>
+            <button onclick="exportDirectPDF('payroll-a4-sheet', 'Bulletin_De_Paie')" class="w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-lg flex items-center justify-center gap-2 transition">
+              <i data-lucide="printer" class="w-4 h-4"></i>
+              <span data-i18n="btn_print_pdf">تحميل / طباعة كشف الراتب PDF A4</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8">
+          <div id="payroll-a4-sheet" class="a4-preview-box rounded-2xl p-6 sm:p-8 space-y-5">
+            <div class="doc-themed-header flex justify-between items-start pb-3">
+              <div class="flex items-center gap-3">
+                <img id="pay-company-logo" src="" alt="Logo" class="w-12 h-12 rounded-xl object-contain border border-slate-200 hidden" />
+                <div>
+                  <h3 id="pay-comp-name" class="font-black text-base text-slate-900">اسم المؤسسة</h3>
+                  <p id="pay-comp-address" class="text-xs text-slate-600">عنوان المؤسسة</p>
+                  <p id="pay-comp-ids" class="text-[11px] font-mono text-slate-500">RC: — | NIF: —</p>
+                </div>
+              </div>
+              <div class="text-left">
+                <h2 id="pay-sheet-title" class="doc-themed-text text-lg font-black">كشف الراتب الشهري (Bulletin de Paie)</h2>
+                <p id="pay-period-label" class="text-xs font-bold text-slate-700">الفترة: 2026-11</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-xs">
+              <div><span class="text-slate-500">العامل:</span> <strong id="pay-emp-name-lbl">—</strong></div>
+              <div><span class="text-slate-500">المنصب:</span> <strong id="pay-emp-role-lbl">—</strong></div>
+              <div><span class="text-slate-500">رقم الضمان الاجتماعي CNAS:</span> <strong id="pay-emp-cnas-lbl" class="font-mono">—</strong></div>
+              <div><span class="text-slate-500">أيام العمل:</span> <strong id="pay-emp-days-lbl">26 يوم</strong></div>
+            </div>
+
+            <table class="w-full text-xs border-collapse border border-slate-300">
+              <thead class="doc-themed-bg">
+                <tr>
+                  <th class="p-2.5 text-right border border-slate-700">البيان (Rubrique)</th>
+                  <th class="p-2.5 text-center border border-slate-700">الأساس / النسبة</th>
+                  <th class="p-2.5 text-left border border-slate-700">المكاسب (+)</th>
+                  <th class="p-2.5 text-left border border-slate-700">الاقتطاعات (-)</th>
+                </tr>
+              </thead>
+              <tbody id="payroll-lines-body" class="divide-y divide-slate-200"></tbody>
+            </table>
+
+            <div class="doc-themed-bg flex items-center justify-between p-4 rounded-2xl">
+              <div>
+                <p class="text-[11px] opacity-85">الصافي للدفع (Net à Payer)</p>
+                <p id="pay-net-total" class="text-2xl font-black">0.00 دج</p>
+              </div>
+              <div id="pay-qr-box" class="qr-tight-frame"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. التصريح الجبائي G50 وقارئ DLG Comptaz الحقيقي ==================== -->
+    <section id="tab-g50" class="app-tab hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-4 glass-card rounded-3xl p-5 space-y-4 h-fit">
+          <h2 class="font-black text-base text-slate-900 flex items-center gap-2">
+            <i data-lucide="landmark" class="w-5 h-5 text-teal-500"></i>
+            <span>حاسبة G50 ومحلل DLG Comptaz / NSCF</span>
+          </h2>
+
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">شهر التصريح الجبائي</label>
+              <input type="month" id="g50-month" value="2026-11" onchange="calculateG50()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">رقم الأعمال الخاضع لـ TVA 19% (HT دج)</label>
+              <input type="number" id="g50-ca-ht" value="0" min="0" oninput="calculateG50()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">TVA القابلة للاسترجاع (المشتريات دج)</label>
+              <input type="number" id="g50-tva-ded" value="0" min="0" oninput="calculateG50()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">مبيعات نقدية (طابع 1%)</label>
+                <input type="number" id="g50-cash-sales" value="0" min="0" oninput="calculateG50()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">تسبيق IBS / IRG (دج)</label>
+                <input type="number" id="g50-ibs-acompte" value="0" min="0" oninput="calculateG50()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-teal-50 border border-teal-200 space-y-2">
+              <label class="block font-extrabold text-teal-900">فحص أرشيف المحاسبة DLG Comptaz (.zip)</label>
+              <input type="file" accept=".zip" onchange="inspectDlgComptazArchive(event)" class="w-full text-[11px] bg-white p-2 rounded-xl border border-teal-300" />
+              <div id="dlg-archive-status" class="text-[11px] text-teal-800 font-semibold leading-relaxed">
+                يفك ضغط الأرشيف فعلياً للتحقق من ملفات <code>NSCF_ACTIF / PASSIF / CR_FISCAL</code> و<code>PCC_TVA / AUX / GLV</code> وقراءة الحسابات غير المعالجة.
+              </div>
+            </div>
+
+            <button onclick="exportDirectPDF('g50-a4-sheet', 'Declaration_G50')" class="w-full py-3 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-extrabold text-xs shadow-lg flex items-center justify-center gap-2 transition">
+              <i data-lucide="printer" class="w-4 h-4"></i>
+              <span>طباعة جدول تحضير G50 بصيغة PDF A4</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-5">
+          <div id="g50-a4-sheet" class="a4-preview-box rounded-2xl p-6 sm:p-8 space-y-4">
+            <div class="doc-themed-header flex justify-between items-start pb-3">
+              <div class="flex items-center gap-3">
+                <img id="g50-company-logo" src="" alt="Logo" class="w-12 h-12 rounded-xl object-contain border border-slate-200 hidden" />
+                <div>
+                  <p class="text-[10px] font-bold text-slate-500">الجمهورية الجزائرية الديمقراطية الشعبية — المديرية العامة للضرائب (DGI)</p>
+                  <h2 class="text-lg font-black text-slate-900 mt-0.5">جدول تحضير التصريح الجبائي الشهري — Série G n° 50</h2>
+                  <p id="g50-comp-header" class="doc-themed-text text-xs font-bold mt-1">المؤسسة | NIF: — | Art: —</p>
+                </div>
+              </div>
+              <div class="text-left">
+                <span class="doc-themed-bg px-3 py-1 rounded-lg font-mono text-xs font-bold" id="g50-period-badge">2026-11</span>
+                <p class="text-[10px] text-slate-500 mt-1">آخر أجل للإيداع: يوم 20 من الشهر</p>
+              </div>
+            </div>
+
+            <table class="w-full text-xs border-collapse border border-slate-300">
+              <thead class="doc-themed-bg">
+                <tr>
+                  <th class="p-2.5 text-right border border-slate-700">الضريبة / الرسم (Impôt / Taxe)</th>
+                  <th class="p-2.5 text-center border border-slate-700">الوعاء الخاضع (Base)</th>
+                  <th class="p-2.5 text-center border border-slate-700">النسبة</th>
+                  <th class="p-2.5 text-left border border-slate-700">المبلغ المستحق للدفع (دج)</th>
+                </tr>
+              </thead>
+              <tbody id="g50-table-body" class="divide-y divide-slate-200"></tbody>
+            </table>
+
+            <div class="doc-themed-bg flex items-center justify-between p-4 rounded-2xl">
+              <div>
+                <p class="text-xs opacity-85">إجمالي حقوق التصريح G50 المستحقة الدفع</p>
+                <p id="g50-grand-total" class="text-2xl font-black">0.00 دج</p>
+              </div>
+              <div id="g50-qr-box" class="qr-tight-frame"></div>
+            </div>
+          </div>
+
+          <div id="dlg-extracted-details" class="hidden glass-card rounded-3xl p-5 space-y-3 border-r-4 border-r-teal-600"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. الفواتير التجارية الجزائرية (Facturation) ==================== -->
+    <section id="tab-invoices" class="app-tab hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-4 glass-card rounded-3xl p-5 space-y-4 h-fit">
+          <h2 class="font-black text-base text-slate-900 flex items-center gap-2">
+            <i data-lucide="receipt" class="w-5 h-5 text-amber-500"></i>
+            <span>منشئ الفواتير التجارية (Facture DZ)</span>
+          </h2>
+          <div class="space-y-3 text-xs">
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">رقم الفاتورة</label>
+                <input type="text" id="inv-number" value="FAC-2026-001" oninput="renderInvoicePreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+              </div>
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">طريقة الدفع</label>
+                <select id="inv-payment-mode" onchange="renderInvoicePreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold bg-white">
+                  <option value="cheque">شيك بنكي / تحويل (بدون طابع)</option>
+                  <option value="espece">نقداً Espèce (+ حق الطابع 1%)</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">اسم الزبون / المؤسسة الزبونة</label>
+              <input type="text" id="inv-client-name" placeholder="أدخل اسم الزبون أو المؤسسة..." oninput="renderInvoicePreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">NIF و RC الزبون وعنوانه</label>
+              <input type="text" id="inv-client-ids" placeholder="NIF: ... | RC: ... | العنوان" oninput="renderInvoicePreview()" class="w-full px-3 py-2 rounded-xl border border-slate-300 font-mono font-bold" />
+            </div>
+
+            <div class="bg-slate-50 p-3 rounded-2xl border border-slate-200 space-y-2">
+              <p class="font-extrabold text-slate-800">إضافة سطر / خدمة للفاتورة:</p>
+              <input type="text" id="inv-item-desc" placeholder="تعيين الخدمة أو السلعة..." class="w-full px-3 py-2 rounded-xl border border-slate-300" />
+              <div class="grid grid-cols-2 gap-2">
+                <input type="number" id="inv-item-qty" value="1" min="1" placeholder="الكمية" class="px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+                <input type="number" id="inv-item-price" min="0" placeholder="سعر الوحدة HT (دج)" class="px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              </div>
+              <button onclick="addInvoiceItem()" class="w-full py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold">+ إدراج في الفاتورة</button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="saveCurrentInvoice()" class="py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs flex items-center justify-center gap-1.5 transition">
+                <i data-lucide="save" class="w-4 h-4"></i>
+                <span>حفظ الفاتورة</span>
+              </button>
+              <button onclick="resetNewInvoice()" class="py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold text-xs border border-slate-300 transition">
+                فاتورة جديدة
+              </button>
+            </div>
+
+            <button onclick="exportDirectPDF('invoice-a4-sheet', 'Facture_Commerciale')" class="w-full py-3 rounded-2xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold text-xs shadow-lg flex items-center justify-center gap-2 transition">
+              <i data-lucide="printer" class="w-4 h-4"></i>
+              <span>طباعة الفاتورة الرسمية PDF A4</span>
+            </button>
+
+            <div class="pt-2 border-t border-slate-200 space-y-2">
+              <p class="font-extrabold text-slate-800">سجل الفواتير المحفوظة (<span id="saved-invoices-count">0</span>):</p>
+              <div id="saved-invoices-list" class="space-y-1.5 max-h-44 overflow-y-auto"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8">
+          <div id="invoice-a4-sheet" class="a4-preview-box rounded-2xl p-6 sm:p-8 space-y-5">
+            <div class="doc-themed-header flex justify-between items-start pb-4 gap-4">
+              <div class="flex items-center gap-3">
+                <img id="inv-company-logo" src="" alt="Logo" class="w-14 h-14 rounded-xl object-contain border border-slate-200 hidden" />
+                <div>
+                  <h3 id="inv-comp-name" class="font-black text-base text-slate-900">اسم المؤسسة</h3>
+                  <p id="inv-comp-address" class="text-xs text-slate-600">عنوان المؤسسة</p>
+                  <p id="inv-comp-ids" class="text-[11px] font-mono text-slate-500">RC: — | NIF: — | Art: —</p>
+                  <p id="inv-comp-rib" class="text-[11px] font-mono text-slate-600 font-bold mt-0.5"></p>
+                </div>
+              </div>
+              <div class="text-left">
+                <span class="doc-themed-bg px-3 py-1 rounded-lg font-black text-xs">فاتورة تجارية (FACTURE)</span>
+                <p id="inv-num-display" class="font-mono font-black text-sm text-slate-900 mt-1.5">N° FAC-2026-001</p>
+                <p id="inv-date-display" class="text-[11px] text-slate-500 font-bold"></p>
+              </div>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs space-y-1">
+              <p class="text-[10px] font-extrabold uppercase text-slate-500">الزبون (Doit / Client) :</p>
+              <p id="inv-client-display" class="font-black text-sm text-slate-900">[اسم الزبون]</p>
+              <p id="inv-client-ids-display" class="font-mono text-slate-600">NIF: — | RC: —</p>
+            </div>
+
+            <table class="w-full text-xs border-collapse border border-slate-300">
+              <thead class="doc-themed-bg">
+                <tr>
+                  <th class="p-2.5 text-right border border-slate-700">التعيين (Désignation)</th>
+                  <th class="p-2.5 text-center border border-slate-700 w-16">الكمية</th>
+                  <th class="p-2.5 text-left border border-slate-700 w-28">سعر الوحدة HT</th>
+                  <th class="p-2.5 text-left border border-slate-700 w-32">المبلغ الإجمالي HT</th>
+                </tr>
+              </thead>
+              <tbody id="inv-lines-body" class="divide-y divide-slate-200"></tbody>
+            </table>
+
+            <div class="flex flex-wrap items-start justify-between gap-4 pt-2">
+              <div class="flex items-center gap-3">
+                <div id="inv-qr-box" class="qr-tight-frame"></div>
+                <div class="text-[11px] text-slate-600 max-w-xs space-y-1">
+                  <p id="inv-amount-words" class="font-extrabold text-slate-900"></p>
+                  <p class="text-[10px] text-slate-500">فاتورة مطابقة للتشريع الجبائي التجاري الجزائري.</p>
+                </div>
+              </div>
+              <div id="inv-totals-box" class="w-full sm:w-64 bg-slate-50 border border-slate-300 rounded-2xl p-3.5 text-xs space-y-1.5"></div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-200 flex justify-end">
+              <div class="text-center space-y-2">
+                <p class="text-xs font-extrabold text-slate-900">الختم والتوقيع (Cachet et Signature)</p>
+                <div class="doc-themed-border w-36 h-14 border-2 border-dashed rounded-xl flex items-center justify-center text-[10px] font-bold doc-themed-text">
+                  ختم المؤسسة
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. سجل العمال (Employees) ==================== -->
+    <section id="tab-employees" class="app-tab hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl font-black text-slate-900 flex items-center gap-2">
+              <i data-lucide="users" class="w-6 h-6 text-red-500"></i>
+              <span>قاعدة بيانات العمال الشاملة والتصريح لدى CNAS</span>
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">أدخل جميع بيانات عمالك هنا لتُدرج آلياً في العقود، كشوف الرواتب، وسجل الحضور.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200 text-xs">
+          <input type="text" id="new-emp-name" placeholder="الاسم واللقب الكامل *" class="px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+          <input type="text" id="new-emp-birth" placeholder="تاريخ ومكان الميلاد (مثال: 1994/03/12 بالجزائر)" class="px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+          <input type="text" id="new-emp-nin" placeholder="رقم بطاقة التعريف الوطنية (NIN)" class="px-3 py-2.5 rounded-xl border border-slate-300 font-mono font-bold" />
+          <input type="text" id="new-emp-cnas" placeholder="رقم الضمان الاجتماعي CNAS *" class="px-3 py-2.5 rounded-xl border border-slate-300 font-mono font-bold" />
+          <input type="text" id="new-emp-role" placeholder="المنصب المهني *" class="px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+          <input type="tel" id="new-emp-phone" placeholder="رقم هاتف العامل" class="px-3 py-2.5 rounded-xl border border-slate-300 font-mono font-bold" />
+          <input type="number" id="new-emp-salary" min="0" placeholder="الأجر القاعدي (دج) *" class="px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+          <div class="flex gap-2">
+            <select id="new-emp-contract" class="px-3 py-2.5 rounded-xl border border-slate-300 font-bold bg-white flex-grow">
+              <option value="CDI">CDI (غير محدد المدة)</option>
+              <option value="CDD">CDD (محدد المدة)</option>
+            </select>
+            <button onclick="addEmployee()" class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-extrabold transition shrink-0">+ حفظ العامل</button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-right border-collapse">
+            <thead>
+              <tr class="bg-slate-900 text-white">
+                <th class="p-3 rounded-tr-xl">الاسم الكامل والهوية</th>
+                <th class="p-3">الميلاد والهاتف</th>
+                <th class="p-3">المنصب</th>
+                <th class="p-3">رقم CNAS</th>
+                <th class="p-3">العقد</th>
+                <th class="p-3">الأجر القاعدي</th>
+                <th class="p-3 rounded-tl-xl text-center">إجراءات</th>
+              </tr>
+            </thead>
+            <tbody id="employees-table-body" class="divide-y divide-slate-200 bg-white"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. البوانتاج بملصق المحل QR ==================== -->
+    <section id="tab-attendance" class="app-tab hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 space-y-4">
+          <h2 class="font-black text-base text-slate-900 flex items-center gap-2">
+            <i data-lucide="qr-code" class="w-5 h-5 text-red-500"></i>
+            <span>ملصق البوانتاج المعلّق في المحل / الورشة</span>
+          </h2>
+          <p class="text-xs text-slate-600">اطبع هذا الملصق وعلّقه عند المدخل؛ يمسحه العامل بهاتفه لتسجيل الدخول أو الخروج.</p>
+
+          <div id="shop-sticker-a4" class="a4-preview-box rounded-2xl p-6 text-center space-y-4">
+            <span class="doc-themed-bg inline-block px-3.5 py-1 rounded-full text-[11px] font-extrabold">نقطة تسجيل الحضور الذكية</span>
+            <h3 id="sticker-comp-name" class="font-black text-lg text-slate-900">اسم المؤسسة</h3>
+            <div class="flex justify-center">
+              <div id="shop-sticker-qr" onclick="openWorkerCheckinScreen()" title="اضغط لفتح شاشة تسجيل الحضور" class="qr-tight-frame cursor-pointer"></div>
+            </div>
+            <p class="text-xs font-bold text-slate-700">امسح الرمز بكاميرا هاتفك أو اضغط هنا لتسجيل الدخول / الخروج</p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2">
+            <button onclick="openWorkerCheckinScreen()" class="py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white text-xs font-extrabold">فتح شاشة تسجيل الحضور</button>
+            <button onclick="exportDirectPDF('shop-sticker-a4', 'Sticker_QR_Pointage')" class="py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-extrabold">طباعة الملصق PDF</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="font-black text-base text-slate-900">ورقة الحضور الشهرية الفردية (Fiche de Présence Mensuelle)</h3>
+              <p class="text-[11px] text-slate-500">تُرتّب تلقائياً أيام الشهر لكل موظف حسب تسجيلاته اليومية دون ترتيب يدوي</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <select id="att-report-emp-select" onchange="renderMonthlyEmployeeSheet()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold bg-white"></select>
+              <input type="month" id="att-report-month" onchange="renderMonthlyEmployeeSheet()" class="px-3 py-2 rounded-xl border border-slate-300 font-bold" />
+              <button onclick="exportDirectPDF('attendance-a4-sheet', 'Fiche_Presence_Mensuelle')" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold flex items-center gap-1.5">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                <span>طباعة ورقة الموظف PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="attendance-a4-sheet" class="a4-preview-box rounded-2xl p-6 space-y-4">
+            <div class="doc-themed-header flex justify-between items-center pb-3 gap-3">
+              <div>
+                <h4 id="att-comp-name" class="font-black text-sm text-slate-900">اسم المؤسسة</h4>
+                <p id="att-emp-sheet-subtitle" class="text-xs font-bold text-slate-600 mt-0.5">ورقة الحضور الشهرية للموظف — الشهر: —</p>
+              </div>
+              <div id="att-qr-box" class="qr-tight-frame"></div>
+            </div>
+            <div class="grid grid-cols-3 gap-2 bg-slate-50 border border-slate-200 rounded-xl p-2.5 text-xs">
+              <div><span class="text-slate-500">الموظف:</span> <strong id="att-sheet-emp-name">—</strong></div>
+              <div><span class="text-slate-500">أيام الحضور المسجلة:</span> <strong id="att-sheet-days-count" class="text-emerald-700 font-mono">0 يوم</strong></div>
+              <div><span class="text-slate-500">إجمالي الحركات:</span> <strong id="att-sheet-logs-count" class="font-mono">0</strong></div>
+            </div>
+            <table class="w-full text-xs border-collapse border border-slate-300">
+              <thead class="doc-themed-bg">
+                <tr>
+                  <th class="p-2 text-center border border-slate-700 w-28">اليوم / التاريخ</th>
+                  <th class="p-2 text-right border border-slate-700">الموظف</th>
+                  <th class="p-2 text-center border border-slate-700">دخول (Entrée)</th>
+                  <th class="p-2 text-center border border-slate-700">خروج (Sortie)</th>
+                  <th class="p-2 text-center border border-slate-700">الحالة</th>
+                </tr>
+              </thead>
+              <tbody id="attendance-logs-body" class="divide-y divide-slate-200"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. المستشار والمدقق القانوني 90-11 ==================== -->
+    <section id="tab-legal" class="app-tab hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-6 glass-card rounded-3xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-black text-base text-slate-900 flex items-center gap-2">
+              <i data-lucide="message-square-code" class="w-5 h-5 text-red-500"></i>
+              <span>المستشار القانوني والجبائي الجزائري (90-11 & G50)</span>
+            </h2>
+            <select id="user-gender-select" onchange="appState.gender = this.value" class="px-2.5 py-1 rounded-xl border border-slate-300 text-xs font-bold bg-white">
+              <option value="male">الصفة: أخ / رجل</option>
+              <option value="female">الصفة: أخت / بنت</option>
+            </select>
+          </div>
+
+          <div id="legal-chat-box" class="bg-slate-50 border border-slate-200 rounded-2xl p-4 h-72 overflow-y-auto space-y-3 text-xs leading-6">
+            <div class="bg-white border border-slate-200 p-3 rounded-2xl shadow-sm">
+              <p class="font-extrabold text-red-500 mb-1">المستشار القانوني Gérili.dz:</p>
+              <p>واش خويا العزيز! مرحباً بيك في المستشار القانوني والجبائي الجزائري (قانون العمل 90-11، CNAS، و G50). اختر سؤالاً جاهزاً من الأسفل أو اكتب سؤالك بأي صيغة!</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5 text-[11px]">
+            <button type="button" onclick="quickLegalAsk('ما هي شروط عقد العمل محدد المدة CDD للمشاريع؟')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-red-50 hover:text-red-700 font-bold transition">شروط عقد CDD</button>
+            <button type="button" onclick="quickLegalAsk('كيف يتم الفصل التأديبي القانوني بدون تعسف (المادة 73)؟')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-red-50 hover:text-red-700 font-bold transition">الفصل التأديبي 73</button>
+            <button type="button" onclick="quickLegalAsk('ما هي حسابات CNAS و SNMG وفترة التجربة؟')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-red-50 hover:text-red-700 font-bold transition">CNAS و SNMG</button>
+            <button type="button" onclick="quickLegalAsk('متى وكيف يُودع التصريح الجبائي G50؟')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-red-50 hover:text-red-700 font-bold transition">التصريح G50</button>
+            <button type="button" onclick="quickLegalAsk('كيف تُحسب العطلة السنوية المدفوعة الأجر؟')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-red-50 hover:text-red-700 font-bold transition">العطلة السنوية</button>
+          </div>
+
+          <div class="flex gap-2">
+            <input type="text" id="legal-question-input" onkeypress="if(event.key==='Enter') askLegalAdvisor()" placeholder="اكتب سؤالك هنا (مثلاً: شحال مدة التجربة في CDD؟ كيفاش نحسب G50؟)..." class="flex-grow px-4 py-3 rounded-2xl border border-slate-300 text-xs font-semibold" />
+            <button onclick="askLegalAdvisor()" class="px-5 py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs transition">إرسال</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 glass-card rounded-3xl p-6 space-y-4">
+          <h2 class="font-black text-base text-slate-900 flex items-center gap-2">
+            <i data-lucide="shield-alert" class="w-5 h-5 text-amber-500"></i>
+            <span>المدقق الآلي للعقود (كشف الثغرات قبل التوقيع)</span>
+          </h2>
+          <textarea id="audit-contract-text" rows="7" placeholder="الصق نص عقد العمل هنا لفحص مطابقته لقانون 90-11 و SNMG..." class="w-full p-3.5 rounded-2xl border border-slate-300 text-xs leading-6"></textarea>
+          <button onclick="runContractAudit()" class="w-full py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-extrabold text-xs transition">تدقيق النص قانونياً الآن</button>
+          <div id="audit-result-box" class="hidden rounded-2xl p-4 text-xs space-y-2 border"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== النوافذ المنبثقة (Modals) ==================== -->
+
+  <!-- نافذة مركز الخدمات والنوافذ الشاملة -->
+  <div id="services-launcher-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-4xl w-full p-6 shadow-2xl space-y-5 max-h-[90vh] overflow-y-auto border border-slate-200">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-red-600 text-white flex items-center justify-center"><i data-lucide="layout-grid" class="w-5 h-5"></i></div>
+          <div>
+            <h3 class="font-black text-base text-slate-900">مركز الخدمات والنوافذ (Gérili.dz ERP)</h3>
+            <p class="text-[11px] text-slate-500">اختر الخدمة أو النافذة للانتقال إليها مباشرة</p>
+          </div>
+        </div>
+        <button onclick="closeServicesLauncher()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div id="launcher-cards-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
+    </div>
+  </div>
+
+  <!-- نافذة إعدادات الخادم السحابي (Supabase / REST API Auth & Sync) -->
+  <div id="cloud-config-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto border border-slate-200">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <h3 class="font-black text-base text-slate-900 flex items-center gap-2">
+          <i data-lucide="server" class="w-5 h-5 text-indigo-400"></i>
+          <span>ربط قاعدة البيانات السحابية والحسابات (Supabase / API)</span>
+        </h3>
+        <button onclick="document.getElementById('cloud-config-modal').classList.add('hidden')" class="p-1.5 rounded-lg bg-slate-100 text-slate-600"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs text-slate-700 space-y-1.5 leading-relaxed">
+        <p><strong>التحول إلى منصة سحابية حقيقية متعددة الأجهزة:</strong></p>
+        <p>• اربط مشروع <strong>Supabase</strong> (PostgreSQL + Auth + Realtime) أو خادمك الخاص <code>REST API</code> لتفعيل حساب مستقل لكل مؤسسة ومزامنة العمال والبوانتاج بين الهواتف والحواسيب.</p>
+        <p>• بدون إعداد خادم، يعمل التطبيق بوضع التخزين المحلي الآمن مع إمكانية التصدير والاستيراد <code>.JSON</code>.</p>
+      </div>
+      <div class="space-y-2.5 text-xs">
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">رابط الخادم أو مشروع Supabase (Project / API URL)</label>
+          <input type="url" id="backend-api-url-input" placeholder="https://xyzcompany.supabase.co أو https://api.gerili.dz/v1" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-mono font-bold" />
+        </div>
+        <div>
+          <label class="block font-bold text-slate-700 mb-1">مفتاح العميل العام (Supabase Anon Key — اختياري)</label>
+          <input type="text" id="google-client-id-input" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6..." class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-mono" />
+        </div>
+      </div>
+
+      <div id="cloud-auth-box" class="bg-indigo-50/70 border border-indigo-200 rounded-2xl p-3.5 space-y-2.5 text-xs">
+        <p class="font-extrabold text-indigo-950">حساب المؤسسة السحابي (تسجيل الدخول / إنشاء حساب):</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <input type="email" id="cloud-auth-email" placeholder="البريد الإلكتروني للمؤسسة" class="px-3 py-2 rounded-xl border border-indigo-200 bg-white font-bold" />
+          <input type="password" id="cloud-auth-pass" placeholder="كلمة المرور" class="px-3 py-2 rounded-xl border border-indigo-200 bg-white font-bold" />
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="cloudSignIn()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold">تسجيل الدخول والمزامنة</button>
+          <button onclick="cloudSignUp()" class="px-3.5 py-2 rounded-xl bg-white hover:bg-indigo-100 text-indigo-800 border border-indigo-300 font-extrabold">إنشاء حساب مؤسسة</button>
+        </div>
+        <p id="cloud-user-session-lbl" class="text-[11px] text-indigo-800 font-semibold">الحالة: غير مسجل الدخول سحابياً.</p>
+      </div>
+
+      <div class="flex gap-2 pt-1">
+        <button onclick="saveCloudEndpointConfig()" class="flex-grow py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs">حفظ إعدادات الخادم</button>
+        <button onclick="clearCloudEndpointConfig()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs">الوضع المحلي</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة طلب الاشتراك عبر الخادم -->
+  <div id="payment-request-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4 border border-slate-200">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+        <h3 class="font-black text-base text-slate-900 flex items-center gap-2">
+          <i data-lucide="credit-card" class="w-5 h-5 text-red-500"></i>
+          <span>طلب تفعيل باقة <span id="pay-modal-plan-title" class="text-red-500">Pro</span></span>
+        </h3>
+        <button onclick="document.getElementById('payment-request-modal').classList.add('hidden')" class="p-1.5 rounded-lg bg-slate-100 text-slate-600"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+
+      <div id="payment-endpoint-info" class="bg-amber-50 border border-amber-200 rounded-2xl p-3 text-xs text-amber-950 leading-relaxed"></div>
+
+      <div class="space-y-2.5 text-xs">
+        <input type="text" id="req-client-name" placeholder="الاسم الكامل / اسم المؤسسة *" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+        <input type="tel" id="req-client-phone" placeholder="رقم هاتفك للتواصل *" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+        <input type="email" id="req-client-email" placeholder="البريد الإلكتروني لاستلام مفتاح الترخيص *" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+      </div>
+
+      <button onclick="dispatchServerCheckout()" class="w-full py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs shadow-lg flex items-center justify-center gap-2">
+        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        <span id="pay-modal-cta-label">إرسال الطلب إلى الخادم</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="qr-verify-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl text-center space-y-4 border-t-4 border-emerald-600">
+      <div class="w-14 h-14 rounded-full bg-emerald-50 text-emerald-500 flex items-center justify-center mx-auto">
+        <i data-lucide="qr-code" class="w-8 h-8"></i>
+      </div>
+      <h3 class="text-lg font-black text-slate-900">محتوى رمز QR المُشفّر في الوثيقة</h3>
+      <div id="qr-verify-details" class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs text-right space-y-1.5"></div>
+      <button onclick="document.getElementById('qr-verify-modal').classList.add('hidden')" class="w-full py-2.5 rounded-xl bg-slate-900 text-white font-bold text-xs">إغلاق</button>
+    </div>
+  </div>
+
+  <div id="worker-checkin-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl text-center space-y-4 border border-slate-200">
+      <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-[11px] font-extrabold">تسجيل البوانتاج بالملصق (ساعة تلقائية)</span>
+      <h3 id="worker-live-clock" class="text-3xl font-black font-mono text-slate-900">08:00:00</h3>
+      <p id="worker-live-date" class="text-xs font-bold text-slate-500 font-mono">YYYY-MM-DD</p>
+      <div class="text-right space-y-1.5 text-xs">
+        <label class="block font-bold text-slate-700">اكتب الاسم واللقب (أو اختر من القائمة):</label>
+        <input type="text" id="worker-checkin-fullname" list="workers-datalist" placeholder="الاسم واللقب الكامل..." class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-bold" />
+        <datalist id="workers-datalist"></datalist>
+      </div>
+      <div class="grid grid-cols-2 gap-2">
+        <button onclick="recordWorkerAttendance('دخول (Entrée)')" class="py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs">تسجيل دخول الآن</button>
+        <button onclick="recordWorkerAttendance('خروج (Sortie)')" class="py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs">تسجيل خروج الآن</button>
+      </div>
+      <button onclick="document.getElementById('worker-checkin-modal').classList.add('hidden')" class="text-xs text-slate-500 font-bold">إغلاق</button>
+    </div>
+  </div>
+
+  <div id="print-isolation-stage" class="hidden"></div>
+
+  <!-- ==================== شريط التنقل السفلي المخصص للهواتف الذكية ==================== -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-slate-950/95 backdrop-blur-md text-slate-300 border-t border-slate-800 px-2 py-1.5 flex items-center justify-around text-[10px] font-bold">
+    <button onclick="switchTab('tab-home')" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white">
+      <i data-lucide="home" class="w-4 h-4 text-red-500"></i>
+      <span>الرئيسية</span>
+    </button>
+    <button onclick="switchTab('tab-docs')" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white">
+      <i data-lucide="file-signature" class="w-4 h-4"></i>
+      <span>العقود</span>
+    </button>
+    <button onclick="switchTab('tab-employees')" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white">
+      <i data-lucide="users" class="w-4 h-4"></i>
+      <span>العمال</span>
+    </button>
+    <button onclick="switchTab('tab-invoices')" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white">
+      <i data-lucide="receipt" class="w-4 h-4"></i>
+      <span>الفواتير</span>
+    </button>
+    <button onclick="openServicesLauncher()" class="flex flex-col items-center gap-0.5 py-1 px-2 text-amber-400">
+      <i data-lucide="layout-grid" class="w-4 h-4"></i>
+      <span>الخدمات</span>
+    </button>
+  </nav>
+
+  <div id="toast-banner" class="hidden fixed bottom-16 md:bottom-5 left-5 z-50 bg-slate-950 text-white px-4 py-3 rounded-2xl shadow-2xl border border-slate-700 text-xs font-bold flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-text">تم الحفظ بنجاح</span>
+  </div>
+
+  <script>
+    window.addEventListener('error', (e) => {
+      console.warn('Gerili Safe Runtime Guard:', e.message);
+    });
+
+    function safeJsonParse(raw, fallback) {
+      if (!raw) return fallback;
+      try {
+        const parsed = JSON.parse(raw);
+        return parsed === null ? fallback : parsed;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function getLocalDateString(date = new Date()) {
+      const y = date.getFullYear();
+      const m = String(date.getMonth() + 1).padStart(2, '0');
+      const d = String(date.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    const appState = {
+      lang: 'ar',
+      gender: 'male',
+      apiBaseUrl: localStorage.getItem('gerili_api_base_url') || '',
+      googleClientId: localStorage.getItem('gerili_google_client_id') || '',
+      verifiedSessionToken: sessionStorage.getItem('gerili_verified_token') || '',
+      verifiedPlanName: sessionStorage.getItem('gerili_verified_plan') || '',
+      docTheme: safeJsonParse(localStorage.getItem('gerili_doc_theme'), {
+        accentColor: '#0f172a',
+        borderColor: '#0f172a',
+        borderStyle: 'solid'
+      }),
+      company: safeJsonParse(localStorage.getItem('gerili_company'), {
+        name: '',
+        manager: '',
+        address: '',
+        rc: '',
+        nif: '',
+        art: '',
+        nis: '',
+        phone: '',
+        rib: '',
+        logo: ''
+      }),
+      employees: safeJsonParse(localStorage.getItem('gerili_employees'), []),
+      invoiceItems: safeJsonParse(localStorage.getItem('gerili_invoice_items'), []),
+      savedInvoices: safeJsonParse(localStorage.getItem('gerili_saved_invoices'), []),
+      attendanceLogs: safeJsonParse(localStorage.getItem('gerili_attendance'), []),
+      cloudUserEmail: sessionStorage.getItem('gerili_cloud_user_email') || '',
+      selectedCheckoutPlan: { name: 'Pro', price: 12000 },
+      lastPayrollIrg: 0
+    };
+
+    const SERVICES_CATALOG = [
+      { id: 'tab-plans', icon: 'building-2', color: 'text-slate-800 dark:text-slate-200 bg-slate-100', ar: 'هوية الشركة واللوغو والترخيص', fr: 'Identité Entreprise & Licence', en: 'Company Profile & License', descAr: 'إدراج اسم الشركة، Logo، RC، NIF، والربط بالخادم', descFr: 'Logo, RC, NIF, Article et vérification serveur', descEn: 'Company logo, RC, NIF, tax IDs & server sync' },
+      { id: 'tab-docs', icon: 'file-signature', color: 'text-red-500 bg-red-50', ar: 'العقود والوثائق (15 نموذجاً)', fr: 'Contrats & Actes (15 Modèles)', en: 'Contracts & Docs (15 Models)', descAr: 'عقد عمل المشاريع 12 مادة، CDD/CDI، وتخصيص الألوان', descFr: 'CDD Chantier 12 articles, CDI, couleurs & cadres', descEn: 'Project CDD 12 articles, CDI & custom colors' },
+      { id: 'tab-employees', icon: 'users', color: 'text-sky-500 bg-sky-50', ar: 'قاعدة بيانات العمال الشاملة', fr: 'Base de Données Employés', en: 'Full Employees Directory', descAr: 'تسجيل العمال بالهوية، الميلاد، CNAS، والرواتب', descFr: 'Identité complète, CNAS, contrats et salaires', descEn: 'Full staff records, CNAS IDs & salaries' },
+      { id: 'tab-payroll', icon: 'calculator', color: 'text-emerald-500 bg-emerald-50', ar: 'كشوف الرواتب CNAS/IRG', fr: 'Bulletins de Paie CNAS', en: 'Payslips CNAS / IRG', descAr: 'حساب آلي للاقتطاعات والضريبة بصيغة A4', descFr: 'Calcul automatique CNAS, IEP et IRG A4', descEn: 'Auto calculation for CNAS & IRG A4' },
+      { id: 'tab-g50', icon: 'landmark', color: 'text-teal-500 bg-teal-50', ar: 'التصريح الجبائي G50 و JSZip NSCF', fr: 'Déclaration G50 & JSZip NSCF', en: 'G50 Tax & JSZip NSCF Reader', descAr: 'تحضير G50 الشهري وفك ضغط أرشيف DLG Comptaz', descFr: 'Préparation G50 et lecture réelle ZIP DLG/NSCF', descEn: 'Monthly G50 prep & real DLG Comptaz zip parser' },
+      { id: 'tab-invoices', icon: 'receipt', color: 'text-amber-500 bg-amber-50', ar: 'الفواتير التجارية (Factures)', fr: 'Facturation Commerciale', en: 'Commercial Invoicing', descAr: 'فواتير بـ NIF/RC/Article وحساب TVA والطابع', descFr: 'Factures NIF/Art, TVA 19% et droit de timbre', descEn: 'Invoices with NIF/Art, VAT 19% & stamp duty' },
+      { id: 'tab-attendance', icon: 'qr-code', color: 'text-purple-500 bg-purple-50', ar: 'البوانتاج بملصق المحل QR', fr: 'Pointage Sticker QR', en: 'Shop Sticker QR Attendance', descAr: 'ملصق موحد للمحل/الورشة وورقة الحضور الشهري', descFr: 'Affiche QR magasin/chantier et fiche présence', descEn: 'Unified shop/site QR sticker & presence sheet' },
+      { id: 'tab-legal', icon: 'scale', color: 'text-indigo-400 bg-indigo-50', ar: 'المستشار والمدقق القانوني', fr: 'Conseiller & Auditeur 90-11', en: 'Legal Advisor & Auditor', descAr: 'فحص العقود وكشف الثغرات قبل التوقيع', descFr: 'Audit juridique et conseil loi 90-11', descEn: 'Contract compliance audit & advice' }
+    ];
+
+    function escapeHTML(str) {
+      return String(str ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-banner');
+      const txt = document.getElementById('toast-text');
+      if (!box || !txt) return;
+      txt.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => box.classList.add('hidden'), 3500);
+    }
+
+    function toggleDarkMode() {
+      const isDark = document.body.classList.toggle('dark-mode');
+      localStorage.setItem('gerili_dark_mode', isDark ? '1' : '0');
+      document.getElementById('theme-icon-moon')?.classList.toggle('hidden', isDark);
+      document.getElementById('theme-icon-sun')?.classList.toggle('hidden', !isDark);
+      const lbl = document.getElementById('theme-label-text');
+      if (lbl) lbl.textContent = isDark ? 'نهاري' : 'ليلي';
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function applyDocumentThemeToDOM() {
+      const root = document.documentElement;
+      root.style.setProperty('--doc-accent-color', appState.docTheme.accentColor || '#0f172a');
+      root.style.setProperty('--doc-border-color', appState.docTheme.borderColor || '#0f172a');
+      root.style.setProperty('--doc-border-style', appState.docTheme.borderStyle || 'solid');
+
+      const accentPicker = document.getElementById('doc-accent-color-picker');
+      const borderPicker = document.getElementById('doc-border-color-picker');
+      const styleSelect = document.getElementById('doc-border-style-select');
+      if (accentPicker) accentPicker.value = appState.docTheme.accentColor;
+      if (borderPicker) borderPicker.value = appState.docTheme.borderColor;
+      if (styleSelect) styleSelect.value = appState.docTheme.borderStyle;
+    }
+
+    function updateDocumentTheme() {
+      appState.docTheme.accentColor = document.getElementById('doc-accent-color-picker')?.value || '#0f172a';
+      appState.docTheme.borderColor = document.getElementById('doc-border-color-picker')?.value || '#0f172a';
+      appState.docTheme.borderStyle = document.getElementById('doc-border-style-select')?.value || 'solid';
+      localStorage.setItem('gerili_doc_theme', JSON.stringify(appState.docTheme));
+      applyDocumentThemeToDOM();
+      renderDocumentPreview();
+      calculatePayroll();
+      calculateG50();
+      renderInvoicePreview();
+      updateShopStickerUI();
+    }
+
+    function applyPresetDocTheme(accent, border, style) {
+      appState.docTheme = { accentColor: accent, borderColor: border, borderStyle: style };
+      localStorage.setItem('gerili_doc_theme', JSON.stringify(appState.docTheme));
+      applyDocumentThemeToDOM();
+      updateDocumentTheme();
+      showToast('تم تطبيق سمة الألوان والإطار على جميع الوثائق!');
+    }
+
+    function resetDocumentTheme() {
+      applyPresetDocTheme('#0f172a', '#0f172a', 'solid');
+    }
+
+    function renderServiceCards() {
+      const lang = appState.lang;
+      const html = SERVICES_CATALOG.map(s => {
+        const title = lang === 'fr' ? s.fr : lang === 'en' ? s.en : s.ar;
+        const desc = lang === 'fr' ? s.descFr : lang === 'en' ? s.descEn : s.descAr;
+        return `
+          <button onclick="switchTab('${s.id}'); closeServicesLauncher();" class="glass-card rounded-2xl p-4 text-right hover:border-red-500 hover:-translate-y-0.5 transition flex flex-col justify-between gap-3 group">
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl service-icon-badge ${s.color} flex items-center justify-center"><i data-lucide="${s.icon}" class="w-5 h-5"></i></div>
+              <i data-lucide="arrow-up-left" class="w-4 h-4 text-slate-400 group-hover:text-red-500 transition"></i>
+            </div>
+            <div>
+              <h3 class="font-black text-sm text-slate-900 group-hover:text-red-500 transition">${title}</h3>
+              <p class="text-[11px] text-slate-500 mt-1 leading-relaxed">${desc}</p>
+            </div>
+          </button>
+        `;
+      }).join('');
+      const grid = document.getElementById('home-services-grid');
+      const modalContainer = document.getElementById('launcher-cards-container');
+      if (grid) grid.innerHTML = html;
+      if (modalContainer) modalContainer.innerHTML = html;
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function openServicesLauncher() {
+      document.getElementById('services-launcher-modal')?.classList.remove('hidden');
+      if (window.lucide) window.lucide.createIcons();
+    }
+    function closeServicesLauncher() {
+      document.getElementById('services-launcher-modal')?.classList.add('hidden');
+    }
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.app-tab').forEach(el => el.classList.add('hidden'));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.remove('hidden');
+
+      const crumbBar = document.getElementById('breadcrumb-bar');
+      const crumbTitle = document.getElementById('breadcrumb-current-title');
+      if (tabId === 'tab-home') {
+        crumbBar?.classList.add('hidden');
+      } else {
+        crumbBar?.classList.remove('hidden');
+        const svc = SERVICES_CATALOG.find(s => s.id === tabId);
+        if (crumbTitle && svc) {
+          crumbTitle.textContent = appState.lang === 'fr' ? svc.fr : appState.lang === 'en' ? svc.en : svc.ar;
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function setLanguage(lang) {
+      appState.lang = lang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.body.classList.toggle('lang-ltr', lang !== 'ar');
+
+      ['ar', 'fr', 'en'].forEach(l => {
+        const btn = document.getElementById('btn-lang-' + l);
+        if (btn) {
+          btn.className = l === lang
+            ? 'px-2 py-1 rounded-lg bg-red-600 text-white transition'
+            : 'px-2 py-1 rounded-lg text-slate-300 hover:text-white transition';
+        }
+      });
+
+      const dict = {
+        ar: {
+          nav_services: 'مركز الخدمات',
+          nav_home: 'الرئيسية',
+          switch_module: 'تبديل النافذة',
+          hero_badge: 'نظام ERP متكامل: قانون 90-11 • CNAS • G50 • محلل DLG/NSCF ZIP • الفوترة',
+          hero_title: 'ودّع فوضى الورق ومخاطر النزاعات العمالية والجبائية في مؤسستك',
+          hero_subtitle: 'محرك معالجة فوري لتوليد العقود القانونية، حساب الرواتب CNAS/IRG، تحضير التصريح الجبائي G50، وفحص أرشيف المحاسبة DLG Comptaz (.zip)، مع تحكم كامل في ألوان وإطارات الوثائق الرسمية.',
+          hero_cta_services: 'افتح نافذة الخدمات الشاملة',
+          services_grid_title: 'الأقسام والخدمات المتاحة',
+          view_all_launcher: 'عرض في نافذة شاملة ←',
+          btn_print_pdf: 'تحميل / طباعة PDF الرسمي بالختم و QR'
+        },
+        fr: {
+          nav_services: 'Centre des Services',
+          nav_home: 'Accueil',
+          switch_module: 'Changer de module',
+          hero_badge: 'ERP Complet : Loi 90-11 • CNAS • G50 • Lecteur ZIP NSCF • Facturation',
+          hero_title: 'Dites adieu à la paperasse et aux risques juridiques et fiscaux',
+          hero_subtitle: 'Moteur complet pour générer vos contrats, fiches de paie CNAS/IRG, déclarations G50 et analyser vos archives DLG Comptaz (.zip), avec personnalisation complète des couleurs et cadres.',
+          hero_cta_services: 'Ouvrir tous les services',
+          services_grid_title: 'Modules & Services Disponibles',
+          view_all_launcher: 'Afficher tout →',
+          btn_print_pdf: 'Télécharger / Imprimer PDF Officiel avec QR'
+        },
+        en: {
+          nav_services: 'Services Hub',
+          nav_home: 'Home',
+          switch_module: 'Switch Module',
+          hero_badge: 'Full ERP: Law 90-11 • CNAS • G50 • NSCF ZIP Reader • Invoicing',
+          hero_title: 'Eliminate Paperwork Chaos and Legal & Tax Risks',
+          hero_subtitle: 'Full engine for contracts, CNAS/IRG payslips, G50 tax filings, and DLG Comptaz (.zip) inspection, with full document color & border customization.',
+          hero_cta_services: 'Open All Services Hub',
+          services_grid_title: 'Available Modules & Services',
+          view_all_launcher: 'Open Full Launcher →',
+          btn_print_pdf: 'Download / Print Official PDF with QR'
+        }
+      }[lang];
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      if (document.getElementById('hero-title')) document.getElementById('hero-title').textContent = dict.hero_title;
+      if (document.getElementById('hero-subtitle')) document.getElementById('hero-subtitle').textContent = dict.hero_subtitle;
+
+      renderServiceCards();
+      renderDocumentPreview();
+      calculatePayroll();
+      calculateG50();
+      renderInvoicePreview();
+    }
+
+    function renderRealQR(elementId, payloadText, size = 84) {
+      const container = document.getElementById(elementId);
+      if (!container) return;
+      container.innerHTML = '';
+      if (!window.QRCode) return;
+
+      let safePayload = String(payloadText || 'https://gerili.dz');
+      while (new TextEncoder().encode(safePayload).length > 160) {
+        safePayload = safePayload.slice(0, -5);
+      }
+
+      const darkCol = appState.docTheme.accentColor || '#0f172a';
+      const tempDiv = document.createElement('div');
+      try {
+        new QRCode(tempDiv, {
+          text: safePayload,
+          width: size,
+          height: size,
+          colorDark: darkCol,
+          colorLight: '#ffffff',
+          correctLevel: QRCode.CorrectLevel.M
+        });
+        const canvas = tempDiv.querySelector('canvas');
+        if (canvas) {
+          const singleImg = document.createElement('img');
+          singleImg.src = canvas.toDataURL('image/png');
+          singleImg.alt = 'QR Code';
+          singleImg.width = size;
+          singleImg.height = size;
+          singleImg.style.width = size + 'px';
+          singleImg.style.height = size + 'px';
+          singleImg.style.display = 'block';
+          container.appendChild(singleImg);
+        }
+      } catch (err) {
+        console.warn('QR generation error:', err);
+      }
+    }
+
+    async function exportDirectPDF(elementId, prefix) {
+      if (appState.apiBaseUrl && !appState.verifiedSessionToken) {
+        showToast('يرجى تسجيل الدخول أو تفعيل ترخيصك السحابي أولاً للطباعة.');
+        switchTab('tab-plans');
+        return;
+      }
+
+      const target = document.getElementById(elementId);
+      const stage = document.getElementById('print-isolation-stage');
+      if (!target || !stage) return;
+
+      const clone = target.cloneNode(true);
+      clone.style.boxShadow = 'none';
+      clone.style.maxWidth = '100%';
+      clone.style.width = '100%';
+      clone.style.margin = '0 auto';
+
+      clone.querySelectorAll('.print\\:hidden').forEach(btn => btn.remove());
+
+      stage.innerHTML = '';
+      stage.appendChild(clone);
+      stage.classList.remove('hidden');
+      const prevTitle = document.title;
+      document.title = `Gerili_DZ_${prefix}_${getLocalDateString()}`;
+
+      try {
+        if (document.fonts && document.fonts.ready) await document.fonts.ready;
+        await new Promise(r => setTimeout(r, 250));
+        const cleanupPrintStage = () => {
+          stage.classList.add('hidden');
+          stage.innerHTML = '';
+          document.title = prevTitle;
+        };
+        window.addEventListener('afterprint', cleanupPrintStage, { once: true });
+        window.print();
+        setTimeout(cleanupPrintStage, 1200);
+      } catch (err) {
+        stage.classList.add('hidden');
+        stage.innerHTML = '';
+        document.title = prevTitle;
+      }
+    }
+
+    function openCloudConfigModal() {
+      const apiInput = document.getElementById('backend-api-url-input');
+      const gInput = document.getElementById('google-client-id-input');
+      if (apiInput) apiInput.value = appState.apiBaseUrl;
+      if (gInput) gInput.value = appState.googleClientId;
+      document.getElementById('cloud-config-modal')?.classList.remove('hidden');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function saveCloudEndpointConfig() {
+      const url = document.getElementById('backend-api-url-input')?.value.trim().replace(/\/+$/, '');
+      const gId = document.getElementById('google-client-id-input')?.value.trim();
+      appState.apiBaseUrl = url || '';
+      appState.googleClientId = gId || '';
+      localStorage.setItem('gerili_api_base_url', appState.apiBaseUrl);
+      localStorage.setItem('gerili_google_client_id', appState.googleClientId);
+      updateCloudStatusUI();
+      document.getElementById('cloud-config-modal')?.classList.add('hidden');
+      showToast(appState.apiBaseUrl ? 'تم حفظ رابط الخادم السحابي بنجاح.' : 'تم التبديل إلى وضع التشغيل المحلي.');
+    }
+
+    function clearCloudEndpointConfig() {
+      appState.apiBaseUrl = '';
+      appState.googleClientId = '';
+      appState.verifiedSessionToken = '';
+      appState.verifiedPlanName = '';
+      appState.cloudUserEmail = '';
+      localStorage.removeItem('gerili_api_base_url');
+      localStorage.removeItem('gerili_google_client_id');
+      sessionStorage.removeItem('gerili_verified_token');
+      sessionStorage.removeItem('gerili_verified_plan');
+      sessionStorage.removeItem('gerili_cloud_user_email');
+      updateCloudStatusUI();
+      document.getElementById('cloud-config-modal')?.classList.add('hidden');
+      showToast('تم تفعيل الوضع المحلي المستقل (Client-Side).');
+    }
+
+    async function cloudSignIn() {
+      const email = document.getElementById('cloud-auth-email')?.value.trim();
+      const password = document.getElementById('cloud-auth-pass')?.value;
+      if (!email || !password) {
+        showToast('أدخل البريد الإلكتروني وكلمة المرور.');
+        return;
+      }
+      if (!appState.apiBaseUrl) {
+        showToast('أدخل رابط خادم Supabase أو REST API أعلاه أولاً.');
+        return;
+      }
+      try {
+        const isSupabase = appState.apiBaseUrl.includes('supabase.co');
+        const endpoint = isSupabase
+          ? `${appState.apiBaseUrl}/auth/v1/token?grant_type=password`
+          : `${appState.apiBaseUrl}/auth/login`;
+        const headers = { 'Content-Type': 'application/json' };
+        if (isSupabase && appState.googleClientId) headers['apikey'] = appState.googleClientId;
+
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+        if (res.ok && (data.access_token || data.token)) {
+          appState.verifiedSessionToken = data.access_token || data.token;
+          appState.cloudUserEmail = email;
+          sessionStorage.setItem('gerili_verified_token', appState.verifiedSessionToken);
+          sessionStorage.setItem('gerili_cloud_user_email', email);
+          updateCloudStatusUI();
+          showToast('تم تسجيل الدخول إلى السحابة بنجاح!');
+        } else {
+          showToast(data.error_description || data.message || 'فشل تسجيل الدخول.');
+        }
+      } catch (err) {
+        showToast('تعذر الاتصال بخادم المصادقة.');
+      }
+    }
+
+    async function cloudSignUp() {
+      const email = document.getElementById('cloud-auth-email')?.value.trim();
+      const password = document.getElementById('cloud-auth-pass')?.value;
+      if (!email || !password || password.length < 6) {
+        showToast('أدخل بريداً صحيحاً وكلمة مرور من 6 أحرف على الأقل.');
+        return;
+      }
+      if (!appState.apiBaseUrl) {
+        showToast('أدخل رابط خادم Supabase أو REST API أعلاه أولاً.');
+        return;
+      }
+      try {
+        const isSupabase = appState.apiBaseUrl.includes('supabase.co');
+        const endpoint = isSupabase
+          ? `${appState.apiBaseUrl}/auth/v1/signup`
+          : `${appState.apiBaseUrl}/auth/register`;
+        const headers = { 'Content-Type': 'application/json' };
+        if (isSupabase && appState.googleClientId) headers['apikey'] = appState.googleClientId;
+
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+        if (res.ok) {
+          showToast('تم إنشاء حساب المؤسسة بنجاح! تفقد بريدك للتأكيد أو سجل الدخول.');
+        } else {
+          showToast(data.msg || data.message || 'تعذر إنشاء الحساب.');
+        }
+      } catch (err) {
+        showToast('تعذر الاتصال بالخادم لإنشاء الحساب.');
+      }
+    }
+
+    function exportFullBackupJSON() {
+      const payload = {
+        version: 'gerili-dz-pro-v2',
+        exportedAt: new Date().toISOString(),
+        docTheme: appState.docTheme,
+        company: appState.company,
+        employees: appState.employees,
+        savedInvoices: appState.savedInvoices,
+        attendanceLogs: appState.attendanceLogs
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Gerili_DZ_Backup_${getLocalDateString()}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('تم تحميل ملف النسخة الاحتياطية بنجاح!');
+    }
+
+    function importFullBackupJSON(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        try {
+          const data = JSON.parse(e.target.result);
+          if (!data || typeof data !== 'object' || !data.company) {
+            showToast('ملف النسخة الاحتياطية غير صالح.');
+            return;
+          }
+          if (data.docTheme) {
+            appState.docTheme = data.docTheme;
+            localStorage.setItem('gerili_doc_theme', JSON.stringify(appState.docTheme));
+            applyDocumentThemeToDOM();
+          }
+          appState.company = data.company;
+          appState.employees = Array.isArray(data.employees) ? data.employees : [];
+          appState.savedInvoices = Array.isArray(data.savedInvoices) ? data.savedInvoices : [];
+          appState.attendanceLogs = Array.isArray(data.attendanceLogs) ? data.attendanceLogs : [];
+
+          localStorage.setItem('gerili_company', JSON.stringify(appState.company));
+          localStorage.setItem('gerili_employees', JSON.stringify(appState.employees));
+          localStorage.setItem('gerili_saved_invoices', JSON.stringify(appState.savedInvoices));
+          localStorage.setItem('gerili_attendance', JSON.stringify(appState.attendanceLogs));
+
+          document.getElementById('comp-name').value = appState.company.name || '';
+          document.getElementById('comp-manager').value = appState.company.manager || '';
+          document.getElementById('comp-address').value = appState.company.address || '';
+          document.getElementById('comp-rc').value = appState.company.rc || '';
+          document.getElementById('comp-nif').value = appState.company.nif || '';
+          document.getElementById('comp-art').value = appState.company.art || '';
+          document.getElementById('comp-nis').value = appState.company.nis || '';
+          if (document.getElementById('comp-phone')) document.getElementById('comp-phone').value = appState.company.phone || '';
+          if (document.getElementById('comp-rib')) document.getElementById('comp-rib').value = appState.company.rib || '';
+
+          syncCompanyIdentity();
+          renderEmployees();
+          renderSavedInvoicesList();
+          updateShopStickerUI();
+          showToast('تمت استعادة كافة بيانات المؤسسة والعمال والفواتير بنجاح!');
+        } catch (err) {
+          showToast('تعذر قراءة ملف النسخة الاحتياطية.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function updateCloudStatusUI() {
+      const dot = document.getElementById('cloud-indicator-dot');
+      const lbl = document.getElementById('cloud-status-label');
+      const planLbl = document.getElementById('current-plan-label');
+      const statusTxt = document.getElementById('server-license-status-text');
+      const userLbl = document.getElementById('cloud-user-session-lbl');
+
+      if (userLbl) {
+        userLbl.textContent = appState.cloudUserEmail
+          ? `مسجل الدخول سحابياً: ${appState.cloudUserEmail}`
+          : 'الحالة: غير مسجل الدخول سحابياً.';
+      }
+
+      if (appState.apiBaseUrl) {
+        if (dot) dot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+        if (lbl) lbl.textContent = appState.cloudUserEmail ? appState.cloudUserEmail : 'متصل بالخادم API';
+        if (planLbl) planLbl.textContent = appState.verifiedPlanName ? `مرخّص: ${appState.verifiedPlanName}` : 'بانتظار التحقق السحابي';
+        if (statusTxt) {
+          statusTxt.innerHTML = `متصل بالخادم الخلفي: <code class="font-mono text-indigo-400">${escapeHTML(appState.apiBaseUrl)}</code> — حالة الترخيص: <strong>${appState.verifiedPlanName ? escapeHTML(appState.verifiedPlanName) : 'غير مُفعّل بعد'}</strong>.`;
+        }
+      } else {
+        if (dot) dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+        if (lbl) lbl.textContent = 'تخزين محلي / ربط API';
+        if (planLbl) planLbl.textContent = 'معاينة وتوليد محلي';
+        if (statusTxt) {
+          statusTxt.innerHTML = 'الوضع الحالي: <strong>تشغيل محلي داخل المتصفح (Client-Side)</strong>. لفرض التحقق من الاشتراكات المدفوعة والدفع الإلكتروني عبر الخادم، أدخل رابط <code>Backend API</code>.';
+        }
+      }
+    }
+
+    async function verifyLicenseWithServer() {
+      const key = document.getElementById('activation-code-input')?.value.trim();
+      if (!key) {
+        showToast('أدخل مفتاح الترخيص أولاً.');
+        return;
+      }
+      if (!appState.apiBaseUrl) {
+        showToast('لا يوجد خادم خلفي (Backend API) مربوط حالياً. اربط رابط الخادم أولاً للتحقق الآمن من التراخيص.');
+        openCloudConfigModal();
+        return;
+      }
+      const btn = document.getElementById('btn-verify-license');
+      if (btn) btn.disabled = true;
+      try {
+        const res = await fetch(`${appState.apiBaseUrl}/subscriptions/verify`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ licenseKey: key })
+        });
+        const data = await res.json();
+        if (res.ok && data.valid) {
+          appState.verifiedSessionToken = data.token || 'verified';
+          appState.verifiedPlanName = data.plan || 'Pro';
+          sessionStorage.setItem('gerili_verified_token', appState.verifiedSessionToken);
+          sessionStorage.setItem('gerili_verified_plan', appState.verifiedPlanName);
+          updateCloudStatusUI();
+          showToast(`تم التحقق من الترخيص بنجاح عبر الخادم (${appState.verifiedPlanName})!`);
+        } else {
+          showToast(data.message || 'مفتاح الترخيص غير صالح لدى الخادم.');
+        }
+      } catch (err) {
+        showToast('تعذر الاتصال بالخادم الخلفي. تأكد من صحة رابط API.');
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    function initiateServerPayment(planName, price) {
+      appState.selectedCheckoutPlan = { name: planName, price };
+      const titleEl = document.getElementById('pay-modal-plan-title');
+      const infoEl = document.getElementById('payment-endpoint-info');
+      const ctaEl = document.getElementById('pay-modal-cta-label');
+      if (titleEl) titleEl.textContent = `${planName} (${Number(price).toLocaleString()} دج/شهر)`;
+
+      if (appState.apiBaseUrl) {
+        if (infoEl) infoEl.innerHTML = `سيتم إنشاء جلسة دفع آمنة (Chargily Pay / SATIM) عبر خادمك: <code class="font-mono">${escapeHTML(appState.apiBaseUrl)}/payments/checkout</code>.`;
+        if (ctaEl) ctaEl.textContent = 'المتابعة إلى بوابة الدفع الآمنة';
+      } else {
+        if (infoEl) infoEl.innerHTML = `<strong>تنبيه تقني:</strong> لا يوجد خادم دفع خلفي مربوط حالياً؛ يمكنك ربط رابط <code>Backend API</code> في الإعدادات لإتمام الدفع الآلي.`;
+        if (ctaEl) ctaEl.textContent = 'حفظ بيانات الطلب';
+      }
+      document.getElementById('payment-request-modal')?.classList.remove('hidden');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    async function dispatchServerCheckout() {
+      const name = document.getElementById('req-client-name')?.value.trim();
+      const phone = document.getElementById('req-client-phone')?.value.trim();
+      const email = document.getElementById('req-client-email')?.value.trim();
+      if (!name || !phone || !email) {
+        showToast('يرجى ملء جميع بيانات المؤسسة للتواصل.');
+        return;
+      }
+
+      if (appState.apiBaseUrl) {
+        try {
+          const res = await fetch(`${appState.apiBaseUrl}/payments/checkout`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              plan: appState.selectedCheckoutPlan.name,
+              amountDzd: appState.selectedCheckoutPlan.price,
+              customer: { name, phone, email }
+            })
+          });
+          const data = await res.json();
+          if (res.ok && data.checkoutUrl) {
+            window.location.href = data.checkoutUrl;
+            return;
+          }
+          showToast(data.message || 'تعذر إنشاء جلسة الدفع من الخادم.');
+        } catch (err) {
+          showToast('خطأ في الاتصال بخادم الدفع.');
+        }
+        return;
+      }
+
+      document.getElementById('payment-request-modal')?.classList.add('hidden');
+      showToast('تم حفظ بيانات الطلب محلياً. اربط رابط الخادم API لتوجيه الزبون لبوابة الدفع.');
+    }
+
+    function syncCompanyIdentity() {
+      appState.company.name = document.getElementById('comp-name')?.value.trim() || '';
+      appState.company.manager = document.getElementById('comp-manager')?.value.trim() || '';
+      appState.company.address = document.getElementById('comp-address')?.value.trim() || '';
+      appState.company.rc = document.getElementById('comp-rc')?.value.trim() || '';
+      appState.company.nif = document.getElementById('comp-nif')?.value.trim() || '';
+      appState.company.art = document.getElementById('comp-art')?.value.trim() || '';
+      appState.company.nis = document.getElementById('comp-nis')?.value.trim() || '';
+      appState.company.phone = document.getElementById('comp-phone')?.value.trim() || '';
+      appState.company.rib = document.getElementById('comp-rib')?.value.trim() || '';
+      localStorage.setItem('gerili_company', JSON.stringify(appState.company));
+
+      const displayCompName = appState.company.name || 'أدخل اسم مؤسستك من بطاقة الهوية';
+      ['doc-comp-name', 'pay-comp-name', 'sticker-comp-name', 'att-comp-name', 'inv-comp-name', 'home-comp-name-display'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = displayCompName;
+      });
+      const displayAddress = appState.company.address
+        ? `${appState.company.address}${appState.company.phone ? ' | هاتف: ' + appState.company.phone : ''}`
+        : 'عنوان المؤسسة غير محدد بعد';
+      ['doc-comp-address', 'pay-comp-address', 'inv-comp-address'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = displayAddress;
+      });
+      const fullIds = `RC: ${appState.company.rc || '—'} | NIF: ${appState.company.nif || '—'} | Art: ${appState.company.art || '—'}`;
+      ['doc-comp-ids', 'pay-comp-ids', 'inv-comp-ids', 'home-comp-meta-display'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = fullIds;
+      });
+      const ribEl = document.getElementById('inv-comp-rib');
+      if (ribEl) ribEl.textContent = appState.company.rib ? `RIB / البنك: ${appState.company.rib}` : '';
+
+      const g50Hdr = document.getElementById('g50-comp-header');
+      if (g50Hdr) g50Hdr.textContent = `${displayCompName} | NIF: ${appState.company.nif || '—'} | Art: ${appState.company.art || '—'}`;
+
+      applyAllCompanyLogos();
+      renderDocumentPreview();
+      renderInvoicePreview();
+      calculateG50();
+    }
+
+    function applyAllCompanyLogos() {
+      if (!appState.company.logo) return;
+      ['doc-company-logo', 'pay-company-logo', 'g50-company-logo', 'inv-company-logo', 'settings-logo-preview', 'home-comp-logo-preview'].forEach(id => {
+        const img = document.getElementById(id);
+        if (img) {
+          img.src = appState.company.logo;
+          img.classList.remove('hidden');
+        }
+      });
+    }
+
+    function handleCompanyLogoUpload(e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        appState.company.logo = ev.target.result;
+        localStorage.setItem('gerili_company', JSON.stringify(appState.company));
+        applyAllCompanyLogos();
+        showToast('تم حفظ وتعميم شعار المؤسسة على جميع الوثائق!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderEmployees() {
+      const tbody = document.getElementById('employees-table-body');
+      const docSel = document.getElementById('doc-employee-select');
+      const paySel = document.getElementById('pay-emp-select');
+      const attReportSel = document.getElementById('att-report-emp-select');
+      const workerList = document.getElementById('workers-datalist');
+
+      if (tbody) {
+        if (appState.employees.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="7" class="p-6 text-center text-slate-400 font-bold">لا يوجد عمال مسجلون بعد. أضف أول عامل من النموذج أعلاه ليُربط تلقائياً بالعقود والرواتب.</td></tr>`;
+        } else {
+          tbody.innerHTML = appState.employees.map(emp => `
+            <tr class="hover:bg-slate-50">
+              <td class="p-3">
+                <strong class="block text-slate-900 font-extrabold">${escapeHTML(emp.name)}</strong>
+                <span class="text-[10px] font-mono text-slate-500">NIN: ${escapeHTML(emp.nin || '—')}</span>
+              </td>
+              <td class="p-3 text-slate-600">
+                <span class="block font-semibold">${escapeHTML(emp.birth || '—')}</span>
+                <span class="text-[11px] font-mono text-slate-500">${escapeHTML(emp.phone || '')}</span>
+              </td>
+              <td class="p-3 font-semibold text-slate-700">${escapeHTML(emp.role)}</td>
+              <td class="p-3 font-mono text-slate-700">${escapeHTML(emp.cnas)}</td>
+              <td class="p-3"><span class="px-2 py-0.5 rounded-full bg-red-500/15 text-red-500 font-bold">${escapeHTML(emp.contract)}</span></td>
+              <td class="p-3 font-mono font-bold text-slate-900">${Number(emp.salary).toLocaleString()} دج</td>
+              <td class="p-3 text-center">
+                <button onclick="removeEmployee(${emp.id})" class="text-red-500 hover:underline font-bold">حذف</button>
+              </td>
+            </tr>
+          `).join('');
+        }
+      }
+
+      const optionsHtml = appState.employees.length === 0
+        ? `<option value="">— أضف عاملاً من قسم إدارة العمال أولاً —</option>`
+        : appState.employees.map(emp => `<option value="${emp.id}">${escapeHTML(emp.name)} — ${escapeHTML(emp.role)}</option>`).join('');
+      if (docSel) docSel.innerHTML = optionsHtml;
+      if (paySel) paySel.innerHTML = optionsHtml;
+
+      const logNames = appState.attendanceLogs.map(l => (l.name || '').trim()).filter(Boolean);
+      const allEmployeeNames = Array.from(new Set([...appState.employees.map(e => (e.name || '').trim()), ...logNames])).filter(Boolean);
+
+      if (workerList) {
+        workerList.innerHTML = allEmployeeNames.map(n => `<option value="${escapeHTML(n)}"></option>`).join('');
+      }
+
+      if (attReportSel) {
+        const prevVal = attReportSel.value;
+        attReportSel.innerHTML = allEmployeeNames.length === 0
+          ? `<option value="">— سجل حركة بوانتاج أو أضف موظفاً —</option>`
+          : allEmployeeNames.map(n => `<option value="${escapeHTML(n)}">${escapeHTML(n)}</option>`).join('');
+        if (prevVal && allEmployeeNames.includes(prevVal)) attReportSel.value = prevVal;
+      }
+
+      const countEl = document.getElementById('stat-emp-count');
+      if (countEl) countEl.textContent = appState.employees.length;
+    }
+
+    function addEmployee() {
+      const name = document.getElementById('new-emp-name')?.value.trim();
+      const birth = document.getElementById('new-emp-birth')?.value.trim() || '—';
+      const nin = document.getElementById('new-emp-nin')?.value.trim() || '—';
+      const phone = document.getElementById('new-emp-phone')?.value.trim() || '—';
+      const role = document.getElementById('new-emp-role')?.value.trim();
+      const cnas = document.getElementById('new-emp-cnas')?.value.trim() || '—';
+      const salary = Math.max(0, Number(document.getElementById('new-emp-salary')?.value) || 20000);
+      const contract = document.getElementById('new-emp-contract')?.value || 'CDI';
+
+      if (!name || !role) {
+        showToast('يرجى إدخال اسم العامل ومنصبه المهني.');
+        return;
+      }
+      appState.employees.push({ id: Date.now(), name, birth, nin, phone, role, cnas, contract, salary });
+      localStorage.setItem('gerili_employees', JSON.stringify(appState.employees));
+      ['new-emp-name', 'new-emp-birth', 'new-emp-nin', 'new-emp-phone', 'new-emp-role', 'new-emp-cnas', 'new-emp-salary'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      renderEmployees();
+      renderDocumentPreview();
+      loadEmployeeToPayroll();
+      showToast(`تم حفظ العامل ${name} بنجاح!`);
+    }
+
+    function removeEmployee(id) {
+      appState.employees = appState.employees.filter(e => e.id !== id);
+      localStorage.setItem('gerili_employees', JSON.stringify(appState.employees));
+      renderEmployees();
+      renderDocumentPreview();
+      loadEmployeeToPayroll();
+    }
+
+    function onSelectDocEmployee() {
+      const birthInput = document.getElementById('doc-emp-birth');
+      if (birthInput) {
+        delete birthInput.dataset.manual;
+        birthInput.value = '';
+      }
+      renderDocumentPreview();
+    }
+
+    function renderDocumentPreview() {
+      const type = document.getElementById('doc-type-select')?.value || 'cdd_projet';
+      const empId = Number(document.getElementById('doc-employee-select')?.value);
+      const emp = appState.employees.find(e => e.id === empId) || appState.employees[0] || {
+        name: '[اسم العامل]',
+        birth: '[تاريخ ومكان الميلاد]',
+        cnas: '—',
+        role: '[المنصب المهني]',
+        salary: 20000
+      };
+      const dateVal = document.getElementById('doc-date')?.value || getLocalDateString();
+      const endDateVal = document.getElementById('doc-end-date')?.value.trim();
+      const probationVal = document.getElementById('doc-probation')?.value.trim() || 'ثلاثون (30) يوماً';
+      const reason = document.getElementById('doc-reason')?.value.trim() || '[تحديد المشروع أو مبرر العقد]';
+      const projContractRef = document.getElementById('doc-project-contract-ref')?.value.trim() || '____/2026';
+      const birthInput = document.getElementById('doc-emp-birth');
+      if (birthInput && emp?.birth && emp.birth !== '[تاريخ ومكان الميلاد]' && !birthInput.dataset.manual) {
+        birthInput.value = emp.birth;
+      }
+      const birthInfo = birthInput?.value.trim() || emp?.birth || '[تاريخ ومكان الميلاد]';
+      const courtInfo = document.getElementById('doc-court')?.value.trim() || '[المحكمة المختصة]';
+      const customNote = document.getElementById('doc-custom-note')?.value.trim();
+      const lang = appState.lang;
+      const c = {
+        name: appState.company.name || '[اسم المؤسسة]',
+        manager: appState.company.manager || '[اسم المسيّر]',
+        address: appState.company.address || '[عنوان المؤسسة]',
+        rc: appState.company.rc || '—',
+        nif: appState.company.nif || '—'
+      };
+
+      const dateEl = document.getElementById('doc-date-display');
+      if (dateEl) dateEl.textContent = (lang === 'fr' ? 'Date : ' : lang === 'en' ? 'Date: ' : 'التاريخ: ') + dateVal;
+
+      const titleEl = document.getElementById('doc-main-title');
+      const bodyEl = document.getElementById('doc-body-content');
+      if (!titleEl || !bodyEl) return;
+
+      if (type === 'cdd_projet') {
+        const endPhraseAr = endDateVal ? `إلى غاية: <strong>${escapeHTML(endDateVal)}</strong>` : 'إلى غاية: <strong>نهاية أعمال المشروع</strong>';
+        const endPhraseFr = endDateVal ? `jusqu'au <strong>${escapeHTML(endDateVal)}</strong>` : `jusqu'à <strong>l'achèvement des travaux du projet</strong>`;
+        const endPhraseEn = endDateVal ? `until <strong>${escapeHTML(endDateVal)}</strong>` : `until <strong>the completion of project works</strong>`;
+
+        if (lang === 'fr') {
+          titleEl.textContent = 'CONTRAT DE TRAVAIL À DURÉE DÉTERMINÉE (CHANTIER / PROJET - 12 ARTICLES)';
+          bodyEl.innerHTML = `
+            <p>Entre l'entreprise <strong>${escapeHTML(c.name)}</strong> représentée par son gérant M. <strong>${escapeHTML(c.manager)}</strong>, sise à : ${escapeHTML(c.address)}, ci-après dénommée <strong>l'Employeur</strong>, d'une part,</p>
+            <p>Et M./Mme <strong>${escapeHTML(emp.name)}</strong>, né(e) le/à <strong>${escapeHTML(birthInfo)}</strong> (CNAS : <strong>${escapeHTML(emp.cnas)}</strong>), ci-après dénommé(e) <strong>le Salarié</strong>, d'autre part, il a été convenu ce qui suit :</p>
+            <p><strong>Article 1 (Poste de travail) :</strong> Le salarié est recruté en qualité de <strong>${escapeHTML(emp.role)}</strong>.</p>
+            <p><strong>Article 2 (Lieu d'affectation) :</strong> Le salarié est affecté au projet : <strong>${escapeHTML(reason)}</strong>. Il peut être muté selon les nécessités du service.</p>
+            <p><strong>Article 3 (Durée du contrat) :</strong> Le présent contrat est conclu pour une durée déterminée à compter du <strong>${escapeHTML(dateVal)}</strong> ${endPhraseFr}.</p>
+            <p><strong>Article 4 (Période d'essai) :</strong> Le salarié est soumis à une période d'essai de <strong>${escapeHTML(probationVal)}</strong> à compter de la prise de fonction.</p>
+            <p><strong>Article 5 (Renouvellement) :</strong> Quel que soit le nombre de renouvellements, ce contrat lié à un projet non renouvelable ne saurait se transformer en contrat à durée indéterminée (CDI).</p>
+            <p><strong>Article 6 (Obligations du salarié) :</strong> Le salarié s'engage à exécuter ses missions conformément à la fiche de poste et aux directives de sa hiérarchie.</p>
+            <p><strong>Article 7 (Motif légal - Loi 90-11) :</strong> Le présent recrutement intervient conformément à <strong>l'article 12 de la loi 90-11</strong> du 21/04/1990 modifiée et complétée, pour l'exécution de travaux liés au contrat N° <strong>${escapeHTML(projContractRef)}</strong>.</p>
+            <p><strong>Article 8 (Rémunération) :</strong> Le salarié percevra un salaire mensuel de base de : <strong>${Number(emp.salary).toLocaleString()} DZD</strong>.</p>
+            <p><strong>Article 9 (Fin de la relation de travail) :</strong> Le contrat prend fin de plein droit à l'échéance fixée sans préavis ni indemnité.</p>
+            <p><strong>Article 10 (Démission) :</strong> En cas de démission, le salarié doit présenter une demande écrite et respecter un préavis d'un (01) mois.</p>
+            <p><strong>Article 11 (Règlement des litiges) :</strong> Tout litige sera réglé à l'amiable ; à défaut, le tribunal compétent de <strong>${escapeHTML(courtInfo)}</strong> sera seul compétent.</p>
+            <p><strong>Article 12 (Entrée en vigueur) :</strong> Le présent contrat prend effet à compter du <strong>${escapeHTML(dateVal)}</strong>.</p>
+            ${customNote ? `<p class="bg-slate-50 p-2.5 rounded-lg border border-slate-200"><strong>Clause particulière :</strong> ${escapeHTML(customNote)}</p>` : ''}
+          `;
+        } else if (lang === 'en') {
+          titleEl.textContent = 'FIXED-TERM EMPLOYMENT CONTRACT (PROJECT / SITE - 12 ARTICLES)';
+          bodyEl.innerHTML = `
+            <p>Between <strong>${escapeHTML(c.name)}</strong>, represented by its manager Mr. <strong>${escapeHTML(c.manager)}</strong>, located at: ${escapeHTML(c.address)}, hereinafter referred to as <strong>the Employer</strong>, on the one hand,</p>
+            <p>And Mr./Ms. <strong>${escapeHTML(emp.name)}</strong>, born on/at <strong>${escapeHTML(birthInfo)}</strong> (CNAS: <strong>${escapeHTML(emp.cnas)}</strong>), hereinafter referred to as <strong>the Employee</strong>, on the other hand, it has been agreed as follows:</p>
+            <p><strong>Article 1 (Position):</strong> The Employee is hired as <strong>${escapeHTML(emp.role)}</strong>.</p>
+            <p><strong>Article 2 (Workplace):</strong> The Employee is assigned to the project: <strong>${escapeHTML(reason)}</strong>, and may be reassigned based on operational needs.</p>
+            <p><strong>Article 3 (Duration):</strong> This fixed-term contract starts on <strong>${escapeHTML(dateVal)}</strong> ${endPhraseEn}.</p>
+            <p><strong>Article 4 (Probation Period):</strong> The Employee is subject to a probation period of <strong>${escapeHTML(probationVal)}</strong> from the start date.</p>
+            <p><strong>Article 5 (Renewal):</strong> Regardless of the number of renewals, this project-linked contract shall not convert into an indefinite contract.</p>
+            <p><strong>Article 6 (Employee Duties):</strong> The Employee agrees to fulfill all assigned duties diligently according to the job description.</p>
+            <p><strong>Article 7 (Legal Reason - Law 90-11):</strong> This hiring falls under <strong>Article 12 of Algerian Labor Law 90-11</strong> for non-renewable works under Contract N° <strong>${escapeHTML(projContractRef)}</strong>.</p>
+            <p><strong>Article 8 (Salary):</strong> The Employee shall receive a monthly base salary of <strong>${Number(emp.salary).toLocaleString()} DZD</strong>.</p>
+            <p><strong>Article 9 (Expiration):</strong> The contract expires automatically at term without prior notice.</p>
+            <p><strong>Article 10 (Resignation):</strong> In case of resignation, a written request and a one-month notice period are required.</p>
+            <p><strong>Article 11 (Jurisdiction):</strong> Any dispute shall be settled before the competent court of <strong>${escapeHTML(courtInfo)}</strong>.</p>
+            <p><strong>Article 12 (Effective Date):</strong> This contract enters into force on <strong>${escapeHTML(dateVal)}</strong>.</p>
+            ${customNote ? `<p class="bg-slate-50 p-2.5 rounded-lg border border-slate-200"><strong>Special Clause:</strong> ${escapeHTML(customNote)}</p>` : ''}
+          `;
+        } else {
+          titleEl.textContent = 'عـقـد عـمـل مـحـدد الـمـدة (مشاريع وأشغال — 12 مادة)';
+          bodyEl.innerHTML = `
+            <p>بين المؤسسة المسماة <strong>${escapeHTML(c.name)}</strong> ممثلة بشخص مسيرها السيد <strong>${escapeHTML(c.manager)}</strong> الكائن مقرها بـ: ${escapeHTML(c.address)} بصفته <strong>المستخدم</strong> من جهة،</p>
+            <p>والسيد(ة): <strong>${escapeHTML(emp.name)}</strong> المولود(ة) في/بـ: <strong>${escapeHTML(birthInfo)}</strong> (CNAS: <strong>${escapeHTML(emp.cnas)}</strong>) بصفته <strong>أجيراً</strong> من جهة أخرى، تم الاتفاق على ما يلي:</p>
+            <p><strong>المادة الأولى (منصب العمل):</strong> يشغل الأجير منصب <strong>${escapeHTML(emp.role)}</strong>.</p>
+            <p><strong>المادة الثانية (مكان العمل):</strong> في إطار ممارسة نشاطه المهني يُحوّل الأجير إلى مشروع: <strong>${escapeHTML(reason)}</strong>، كما يمكن تغيير مكان عمله إن اقتضت ضرورة العمل ذلك.</p>
+            <p><strong>المادة الثالثة (مدة عقد العمل):</strong> أُبرم هذا العقد لمدة محددة ابتداءً من تاريخ <strong>${escapeHTML(dateVal)}</strong> ${endPhraseAr}.</p>
+            <p><strong>المادة الرابعة (الفترة التجريبية):</strong> يخضع الأجير لفترة تجربة مدتها <strong>${escapeHTML(probationVal)}</strong> ابتداءً من تاريخ التشغيل. خلال مدة التجربة يمكن لأحد الأطراف أن يضع حداً لعلاقة العمل دون إشعار مسبق أو تعويض.</p>
+            <p><strong>المادة الخامسة (تجديد عقد العمل):</strong> مهما يكن عدد مرات تجديد عقد العمل الحالي وكيفما كانت علاقة العمل فلا يمكن أن تتحول إلى علاقة عمل غير محددة المدة.</p>
+            <p><strong>المادة السادسة (مهام الأجير):</strong> يتعهد ويلتزم الأجير بتنفيذ مهامه حسب وثيقة المنصب وكل عمل يُطلب منه في إطار اختصاصه.</p>
+            <p><strong>المادة السابعة (سبب المدة المحددة):</strong> يدخل تشغيل الأجير في إطار أحكام <strong>المادة 12 من القانون 90-11</strong> المؤرخ في 21/04/1990 المعدل والمتمم لتنفيذ أشغال أو خدمات غير متجددة مرتبطة بالعقد رقم <strong>${escapeHTML(projContractRef)}</strong>.</p>
+            <p><strong>المادة الثامنة (الأجر):</strong> يتقاضى الأجير أجراً شهرياً قاعدياً يقدر بـ: <strong>${Number(emp.salary).toLocaleString()} دج</strong>.</p>
+            <p><strong>المادة التاسعة (انتهاء علاقة العمل):</strong> تنتهي علاقة العمل بصفة عادية وقانونية بانقضاء المدة المحددة في العقد بدون إشعار مسبق.</p>
+            <p><strong>المادة العاشرة (الاستقالة):</strong> على الأجير الذي يبدي رغبته في إنهاء علاقة العمل أن يقدم استقالة كتابية ولا يغادر منصب عمله إلا بعد فترة إشعار مسبق لا تقل عن شهر من تاريخ تقديم الاستقالة.</p>
+            <p><strong>المادة الحادية عشر (تسوية النزاعات):</strong> يلتزم الطرفان في حالة وقوع نزاع حول تنفيذ هذا العقد السعي إلى تسويته ودياً وفي حالة عدم التسوية تكون الهيئة القضائية المختصة لـ <strong>${escapeHTML(courtInfo)}</strong> هي المختصة للفصل فيه.</p>
+            <p><strong>المادة الثانية عشر (دخول العقد حيز التنفيذ):</strong> يدخل هذا العقد حيز التنفيذ ابتداءً من تاريخ <strong>${escapeHTML(dateVal)}</strong>.</p>
+            ${customNote ? `<p class="bg-slate-50 p-2.5 rounded-lg border border-slate-200"><strong>بند إضافي خاص:</strong> ${escapeHTML(customNote)}</p>` : ''}
+          `;
+        }
+      } else {
+        const titlesMap = {
+          cdd: { ar: 'عقد عمل محدد المدة (CDD)', fr: 'CONTRAT DE TRAVAIL À DURÉE DÉTERMINÉE (CDD)', en: 'FIXED-TERM EMPLOYMENT CONTRACT (CDD)' },
+          cdi: { ar: 'عقد عمل غير محدد المدة (CDI)', fr: 'CONTRAT DE TRAVAIL À DURÉE INDÉTERMINÉE (CDI)', en: 'INDEFINITE EMPLOYMENT CONTRACT (CDI)' },
+          pv_install: { ar: 'محضر تنصيب عامل جديد', fr: 'PROCÈS-VERBAL D’INSTALLATION', en: 'INSTALLATION MINUTES' },
+          attestation: { ar: 'شهادة عمل رسمية', fr: 'ATTESTATION DE TRAVAIL', en: 'CERTIFICATE OF EMPLOYMENT' },
+          certificat: { ar: 'شهادة تحرير ونهاية عمل', fr: 'CERTIFICAT DE TRAVAIL', en: 'WORK COMPLETION CERTIFICATE' },
+          mise_demeure_1: { ar: 'إعذار أول بسبب الغياب غير المبرر', fr: 'PREMIÈRE MISE EN DEMEURE', en: 'FIRST FORMAL NOTICE' },
+          mise_demeure_2: { ar: 'إعذار ثانٍ ونهائي قبل الفصل التأديبي', fr: 'DEUXIÈME ET DERNIÈRE MISE EN DEMEURE', en: 'FINAL FORMAL NOTICE' },
+          convocation: { ar: 'استدعاء للمجلس التأديبي (المادة 73)', fr: 'CONVOCATION AU CONSEIL DE DISCIPLINE', en: 'DISCIPLINARY HEARING SUMMONS' },
+          licenciement: { ar: 'مقرر فصل تأديبي قانوني', fr: 'DÉCISION DE LICENCIEMENT DISCIPLINAIRE', en: 'DISCIPLINARY TERMINATION NOTICE' },
+          conge: { ar: 'مقرر عطلة سنوية مدفوعة الأجر', fr: 'TITRE DE CONGÉ ANNUEL', en: 'ANNUAL LEAVE AUTHORIZATION' },
+          ordre_mission: { ar: 'أمر بمهمة وتنقل مهني', fr: 'ORDRE DE MISSION', en: 'MISSION ORDER' },
+          engagement: { ar: 'التزام بالسرية والانضباط الداخلي', fr: 'ENGAGEMENT DE CONFIDENTIALITÉ', en: 'CONFIDENTIALITY AGREEMENT' },
+          solde: { ar: 'وصل تصفية كل الحسابات', fr: 'REÇU POUR SOLDE DE TOUT COMPTE', en: 'FINAL SETTLEMENT RECEIPT' },
+          reglement: { ar: 'مستخرج القانون الداخلي للمؤسسة', fr: 'EXTRAIT DU RÈGLEMENT INTÉRIEUR', en: 'INTERNAL REGULATIONS EXTRACT' }
+        };
+        titleEl.textContent = (titlesMap[type] || titlesMap.cdd)[lang] || titlesMap.cdd.ar;
+
+        if (lang === 'fr') {
+          bodyEl.innerHTML = `
+            <p>Nous soussignés, <strong>${escapeHTML(c.name)}</strong> (RC : ${escapeHTML(c.rc)} / NIF : ${escapeHTML(c.nif)}), représentée par M. <strong>${escapeHTML(c.manager)}</strong>, attestons et convenons ce qui suit concernant M./Mme <strong>${escapeHTML(emp.name)}</strong>, né(e) le/à <strong>${escapeHTML(birthInfo)}</strong>, immatriculé(e) à la CNAS sous le N° <strong>${escapeHTML(emp.cnas)}</strong> :</p>
+            <p><strong>Poste occupé :</strong> ${escapeHTML(emp.role)} • <strong>Rémunération de base :</strong> ${Number(emp.salary).toLocaleString()} DZD.</p>
+            <p><strong>Objet / Motif (Loi 90-11) :</strong> ${escapeHTML(reason)} à compter du <strong>${escapeHTML(dateVal)}</strong>.</p>
+            ${customNote ? `<p class="bg-slate-50 p-2.5 rounded-lg border border-slate-200"><strong>Observation :</strong> ${escapeHTML(customNote)}</p>` : ''}
+            <p>Fait pour servir et valoir ce que de droit.</p>
+          `;
+        } else if (lang === 'en') {
+          bodyEl.innerHTML = `
+            <p>We the undersigned, <strong>${escapeHTML(c.name)}</strong> (RC: ${escapeHTML(c.rc)} / NIF: ${escapeHTML(c.nif)}), represented by Mr. <strong>${escapeHTML(c.manager)}</strong>, hereby certify and agree regarding Mr./Ms. <strong>${escapeHTML(emp.name)}</strong>, born on/at <strong>${escapeHTML(birthInfo)}</strong>, CNAS N° <strong>${escapeHTML(emp.cnas)}</strong>:</p>
+            <p><strong>Position:</strong> ${escapeHTML(emp.role)} • <strong>Base Salary:</strong> ${Number(emp.salary).toLocaleString()} DZD.</p>
+            <p><strong>Subject / Reason (Law 90-11):</strong> ${escapeHTML(reason)} effective <strong>${escapeHTML(dateVal)}</strong>.</p>
+            ${customNote ? `<p class="bg-slate-50 p-2.5 rounded-lg border border-slate-200"><strong>Note:</strong> ${escapeHTML(customNote)}</p>` : ''}
+          `;
+        } else {
+          bodyEl.innerHTML = `
+            <p>نحن الممضون أسفله، <strong>${escapeHTML(c.name)}</strong> (السجل التجاري: ${escapeHTML(c.rc)} / الرقم الجبائي: ${escapeHTML(c.nif)})، ممثلة بمسيرها السيد <strong>${escapeHTML(c.manager)}</strong>، نشهد ونتفق بموجب أحكام القانون 90-11 المتعلق بعلاقات العمل على ما يلي بشأن السيد(ة): <strong>${escapeHTML(emp.name)}</strong>، المولود(ة) في/بـ: <strong>${escapeHTML(birthInfo)}</strong>، والمسجل(ة) لدى الضمان الاجتماعي CNAS تحت رقم <strong>${escapeHTML(emp.cnas)}</strong>:</p>
+            <p>• <strong>المنصب المهني:</strong> ${escapeHTML(emp.role)} &nbsp;|&nbsp; <strong>الأجر القاعدي الشهري:</strong> ${Number(emp.salary).toLocaleString()} دج.</p>
+            <p>• <strong>الموضوع / المبرر القانوني:</strong> ${escapeHTML(reason)} ابتداءً من تاريخ <strong>${escapeHTML(dateVal)}</strong>.</p>
+            ${customNote ? `<p class="bg-slate-50 p-2.5 rounded-lg border border-slate-200"><strong>بند إضافي:</strong> ${escapeHTML(customNote)}</p>` : ''}
+            <p>حُررت هذه الوثيقة رسمياً لتُقدّم عند الاقتضاء وفق التشريع المعمول به.</p>
+          `;
+        }
+      }
+
+      const qrPayload = `DOC|${type}|${emp.name}|NIF:${c.nif}|${dateVal}`;
+      renderRealQR('doc-qr-box', qrPayload, 84);
+    }
+
+    function openQrVerifyFromCurrentDoc() {
+      const empId = Number(document.getElementById('doc-employee-select')?.value);
+      const emp = appState.employees.find(e => e.id === empId) || appState.employees[0] || { name: '—', cnas: '—' };
+      const title = document.getElementById('doc-main-title')?.textContent || '';
+      const details = document.getElementById('qr-verify-details');
+      if (details) {
+        details.innerHTML = `
+          <p><strong>المؤسسة المصدرة:</strong> ${escapeHTML(appState.company.name || '—')}</p>
+          <p><strong>NIF / RC:</strong> ${escapeHTML(appState.company.nif || '—')} / ${escapeHTML(appState.company.rc || '—')}</p>
+          <p><strong>نوع الوثيقة:</strong> ${escapeHTML(title)}</p>
+          <p><strong>المعني بالوثيقة:</strong> ${escapeHTML(emp.name)} (CNAS: ${escapeHTML(emp.cnas)})</p>
+        `;
+      }
+      document.getElementById('qr-verify-modal')?.classList.remove('hidden');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function loadEmployeeToPayroll() {
+      const empId = Number(document.getElementById('pay-emp-select')?.value);
+      const emp = appState.employees.find(e => e.id === empId) || appState.employees[0];
+      const baseEl = document.getElementById('pay-base');
+      if (baseEl && emp) baseEl.value = emp.salary;
+      calculatePayroll();
+    }
+
+    function calculatePayroll() {
+      const empId = Number(document.getElementById('pay-emp-select')?.value);
+      const emp = appState.employees.find(e => e.id === empId) || appState.employees[0];
+      const month = document.getElementById('pay-month')?.value || '2026-11';
+      const days = Math.max(1, Math.min(30, Number(document.getElementById('pay-days')?.value) || 26));
+      const base = Math.max(0, Number(document.getElementById('pay-base')?.value) || 0);
+      const bonus = Math.max(0, Number(document.getElementById('pay-bonus')?.value) || 0);
+      const transport = Math.max(0, Number(document.getElementById('pay-transport')?.value) || 0);
+      const deduct = Math.max(0, Number(document.getElementById('pay-deduct')?.value) || 0);
+
+      const proratedBase = Math.round((base / 26) * days);
+      const cotisable = proratedBase + bonus;
+      const cnasWorker = Math.round(cotisable * 0.09);
+      const imposable = cotisable - cnasWorker;
+      const irg = imposable <= 30000 ? 0 : Math.round((imposable - 30000) * 0.20);
+      appState.lastPayrollIrg = irg;
+      const net = Math.max(0, imposable - irg + transport - deduct);
+
+      if (document.getElementById('pay-emp-name-lbl')) document.getElementById('pay-emp-name-lbl').textContent = emp ? emp.name : '—';
+      if (document.getElementById('pay-emp-role-lbl')) document.getElementById('pay-emp-role-lbl').textContent = emp ? emp.role : '—';
+      if (document.getElementById('pay-emp-cnas-lbl')) document.getElementById('pay-emp-cnas-lbl').textContent = emp ? emp.cnas : '—';
+      if (document.getElementById('pay-emp-days-lbl')) document.getElementById('pay-emp-days-lbl').textContent = days + ' يوم';
+      if (document.getElementById('pay-period-label')) document.getElementById('pay-period-label').textContent = 'الفترة: ' + month;
+      if (document.getElementById('pay-net-total')) document.getElementById('pay-net-total').textContent = net.toLocaleString('fr-DZ', { minimumFractionDigits: 2 }) + ' دج';
+
+      const tbody = document.getElementById('payroll-lines-body');
+      if (tbody) {
+        tbody.innerHTML = `
+          <tr><td class="p-2 border border-slate-300 font-bold">الأجر القاعدي (Salaire de Base)</td><td class="p-2 text-center border border-slate-300">${days} يوم</td><td class="p-2 text-left border border-slate-300 font-mono">${proratedBase.toLocaleString()}</td><td class="p-2 text-left border border-slate-300">—</td></tr>
+          <tr><td class="p-2 border border-slate-300 font-bold">منحة الخبرة والمردودية (IEP / PRC)</td><td class="p-2 text-center border border-slate-300">خاضعة</td><td class="p-2 text-left border border-slate-300 font-mono">${bonus.toLocaleString()}</td><td class="p-2 text-left border border-slate-300">—</td></tr>
+          <tr class="bg-red-50/50"><td class="p-2 border border-slate-300 font-bold text-red-700">اقتطاع الضمان الاجتماعي CNAS</td><td class="p-2 text-center border border-slate-300">9%</td><td class="p-2 text-left border border-slate-300">—</td><td class="p-2 text-left border border-slate-300 font-mono text-red-700">${cnasWorker.toLocaleString()}</td></tr>
+          <tr class="bg-red-50/50"><td class="p-2 border border-slate-300 font-bold text-red-700">الضريبة على الدخل الإجمالي IRG</td><td class="p-2 text-center border border-slate-300">باريم 2026</td><td class="p-2 text-left border border-slate-300">—</td><td class="p-2 text-left border border-slate-300 font-mono text-red-700">${irg.toLocaleString()}</td></tr>
+          <tr><td class="p-2 border border-slate-300 font-bold">منحة النقل والسلة (Transport / Panier)</td><td class="p-2 text-center border border-slate-300">معفاة</td><td class="p-2 text-left border border-slate-300 font-mono">${transport.toLocaleString()}</td><td class="p-2 text-left border border-slate-300">—</td></tr>
+          ${deduct > 0 ? `<tr><td class="p-2 border border-slate-300 font-bold text-red-700">اقتطاعات مختلفة</td><td class="p-2 text-center border border-slate-300">—</td><td class="p-2 text-left border border-slate-300">—</td><td class="p-2 text-left border border-slate-300 font-mono text-red-700">${deduct.toLocaleString()}</td></tr>` : ''}
+        `;
+      }
+      renderRealQR('pay-qr-box', `PAIE|${emp?.name || ''}|${month}|NET:${net}`, 64);
+      calculateG50();
+    }
+
+    function calculateG50() {
+      const month = document.getElementById('g50-month')?.value || '2026-11';
+      const caHt = Math.max(0, Number(document.getElementById('g50-ca-ht')?.value) || 0);
+      const tvaDed = Math.max(0, Number(document.getElementById('g50-tva-ded')?.value) || 0);
+      const cashSales = Math.max(0, Number(document.getElementById('g50-cash-sales')?.value) || 0);
+      const ibsAcompte = Math.max(0, Number(document.getElementById('g50-ibs-acompte')?.value) || 0);
+
+      const irgTotal = appState.employees.length > 0 ? appState.lastPayrollIrg * appState.employees.length : 0;
+      const tvaCollectee = Math.round(caHt * 0.19);
+      const tvaNet = Math.max(0, tvaCollectee - tvaDed);
+      const timbre = Math.round(cashSales * 0.01);
+      const grandTotal = irgTotal + tvaNet + timbre + ibsAcompte;
+
+      const badge = document.getElementById('g50-period-badge');
+      if (badge) badge.textContent = month;
+      const totalEl = document.getElementById('g50-grand-total');
+      if (totalEl) totalEl.textContent = grandTotal.toLocaleString('fr-DZ', { minimumFractionDigits: 2 }) + ' دج';
+
+      const tbody = document.getElementById('g50-table-body');
+      if (tbody) {
+        tbody.innerHTML = `
+          <tr><td class="p-2.5 border border-slate-300 font-bold">IRG / Salaires (الضريبة على رواتب العمال)</td><td class="p-2.5 text-center border border-slate-300 font-mono">${appState.employees.length} عمال</td><td class="p-2.5 text-center border border-slate-300">باريم</td><td class="p-2.5 text-left border border-slate-300 font-mono font-bold">${irgTotal.toLocaleString()}</td></tr>
+          <tr><td class="p-2.5 border border-slate-300 font-bold">Acomptes Provisionnels IBS / IRG (التسبيقات الجبائية)</td><td class="p-2.5 text-center border border-slate-300 font-mono">—</td><td class="p-2.5 text-center border border-slate-300">فصلي</td><td class="p-2.5 text-left border border-slate-300 font-mono font-bold">${ibsAcompte.toLocaleString()}</td></tr>
+          <tr><td class="p-2.5 border border-slate-300 font-bold">TVA Collectée (الرسم على القيمة المضافة المحصّلة)</td><td class="p-2.5 text-center border border-slate-300 font-mono">${caHt.toLocaleString()}</td><td class="p-2.5 text-center border border-slate-300">19%</td><td class="p-2.5 text-left border border-slate-300 font-mono">${tvaCollectee.toLocaleString()}</td></tr>
+          <tr><td class="p-2.5 border border-slate-300 font-bold text-emerald-700">TVA Déductible (الرسم القابل للاسترجاع)</td><td class="p-2.5 text-center border border-slate-300">—</td><td class="p-2.5 text-center border border-slate-300">خصم</td><td class="p-2.5 text-left border border-slate-300 font-mono text-emerald-700">- ${tvaDed.toLocaleString()}</td></tr>
+          <tr class="bg-slate-50"><td class="p-2.5 border border-slate-300 font-black">TVA à Payer (صافي الرسم على القيمة المضافة)</td><td class="p-2.5 text-center border border-slate-300">—</td><td class="p-2.5 text-center border border-slate-300">صافي</td><td class="p-2.5 text-left border border-slate-300 font-mono font-black">${tvaNet.toLocaleString()}</td></tr>
+          <tr><td class="p-2.5 border border-slate-300 font-bold">Droit de Timbre (حقوق الطابع على المبيعات النقدية)</td><td class="p-2.5 text-center border border-slate-300 font-mono">${cashSales.toLocaleString()}</td><td class="p-2.5 text-center border border-slate-300">1%</td><td class="p-2.5 text-left border border-slate-300 font-mono font-bold">${timbre.toLocaleString()}</td></tr>
+        `;
+      }
+      renderRealQR('g50-qr-box', `G50|${appState.company.nif || '0'}|${month}|TOTAL:${grandTotal}`, 64);
+    }
+
+    async function inspectDlgComptazArchive(e) {
+      const file = e.target.files?.[0];
+      const status = document.getElementById('dlg-archive-status');
+      const detailsCard = document.getElementById('dlg-extracted-details');
+      if (!file || !status) return;
+      if (!window.JSZip) {
+        status.textContent = 'مكتبة JSZip غير محملة حالياً.';
+        return;
+      }
+
+      status.textContent = 'جاري فك ضغط وفحص بنية الأرشيف وقراءة القواميس المحاسبية NSCF...';
+      try {
+        const zip = await JSZip.loadAsync(file);
+        const fileNames = Object.keys(zip.files).filter(k => !zip.files[k].dir);
+        const hasTva = fileNames.some(f => f.toUpperCase().includes('PCC_TVA.DLG'));
+        const hasCom = fileNames.some(f => f.toUpperCase().includes('PCC_COM.DLG'));
+        const hasGlv = fileNames.some(f => f.toUpperCase().includes('PCC_GLV.DLG'));
+        const hasAux = fileNames.some(f => f.toUpperCase().includes('PCC_AUX.DLG'));
+        const nscfFiles = fileNames.filter(f => f.toUpperCase().includes('NSCF_'));
+
+        if (nscfFiles.length === 0 && !hasTva && !hasCom) {
+          status.innerHTML = `⚠️ الأرشيف <strong>${escapeHTML(file.name)}</strong> لا يحتوي على بنية DLG Comptaz / NSCF القياسية (تم العثور على ${fileNames.length} ملف).`;
+          detailsCard?.classList.add('hidden');
+          return;
+        }
+
+        let untreatedAccountsTxt = '';
+        const untreatedKey = fileNames.find(f => f.toLowerCase().includes('bilan_liste_comptes_non_traites.txt'));
+        if (untreatedKey) {
+          untreatedAccountsTxt = (await zip.files[untreatedKey].async('string')).trim();
+        }
+
+        const coreTables = [];
+        ['PCC_GLV.DLG', 'PCC_COM.DLG', 'PCC_AUX.DLG', 'PCC_TVA.DLG', 'PCC_JRN.DLG', 'PCC_INV.DLG'].forEach(tbl => {
+          const foundKey = fileNames.find(f => f.toUpperCase().endsWith(tbl));
+          if (foundKey && zip.files[foundKey]._data) {
+            const sz = zip.files[foundKey]._data.uncompressedSize || 0;
+            coreTables.push({ name: tbl, sizeKB: (sz / 1024).toFixed(1) });
+          }
+        });
+
+        status.innerHTML = `
+          <div class="space-y-1">
+            <p class="font-extrabold">✓ تم تحليل <strong>${escapeHTML(file.name)}</strong> (${fileNames.length} ملفاً):</p>
+            <p>• جداول الميزانية NSCF: <strong>${nscfFiles.length} ملف</strong> | جدول TVA: <strong>${hasTva ? 'موجود ✓' : 'ناقص ✕'}</strong></p>
+            <p>• حسابات الغير (<code>PCC_AUX</code>) والقيود (<code>PCC_GLV</code>): <strong>${(hasAux && hasGlv) ? 'متكاملة ✓' : 'جزئية'}</strong></p>
+          </div>
+        `;
+
+        if (detailsCard) {
+          detailsCard.classList.remove('hidden');
+          detailsCard.innerHTML = `
+            <div class="flex items-center justify-between border-b border-slate-200 pb-2">
+              <h3 class="font-black text-sm text-slate-900">تقرير فحص قاعدة بيانات المحاسبة DLG Comptaz / NSCF</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-teal-500/20 text-teal-600 text-[11px] font-extrabold">${escapeHTML(file.name)}</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
+              ${coreTables.map(t => `
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+                  <span class="font-mono font-bold text-slate-900 block">${escapeHTML(t.name)}</span>
+                  <span class="text-[11px] text-slate-500">الحجم: ${t.sizeKB} KB</span>
+                </div>
+              `).join('')}
+            </div>
+            ${untreatedAccountsTxt ? `
+              <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs">
+                <p class="font-extrabold mb-1">تنبيه الحسابات غير المعالجة في الميزانية (<code>bilan_liste_comptes_non_traites.txt</code>):</p>
+                <pre class="font-mono text-[11px] whitespace-pre-wrap">${escapeHTML(untreatedAccountsTxt)}</pre>
+              </div>
+            ` : '<p class="text-[11px] text-emerald-500 font-bold">✓ لا توجد حسابات معلّقة غير معالجة في ملفات الميزانية NSCF.</p>'}
+          `;
+        }
+        showToast('تم فحص محتوى أرشيف المحاسبة DLG Comptaz فعلياً!');
+      } catch (err) {
+        status.innerHTML = `✕ تعذر فك ضغط الملف <strong>${escapeHTML(file.name)}</strong> (تأكد أنه ملف ZIP صالح).`;
+      }
+    }
+
+    function addInvoiceItem() {
+      const desc = document.getElementById('inv-item-desc')?.value.trim();
+      const qty = Math.max(1, Number(document.getElementById('inv-item-qty')?.value) || 1);
+      const price = Number(document.getElementById('inv-item-price')?.value) || 0;
+      if (!desc || price <= 0) {
+        showToast('أدخل وصف الخدمة وسعر الوحدة HT.');
+        return;
+      }
+      appState.invoiceItems.push({ desc, qty, price });
+      localStorage.setItem('gerili_invoice_items', JSON.stringify(appState.invoiceItems));
+      document.getElementById('inv-item-desc').value = '';
+      document.getElementById('inv-item-price').value = '';
+      renderInvoicePreview();
+    }
+
+    function removeInvoiceItem(idx) {
+      appState.invoiceItems.splice(idx, 1);
+      localStorage.setItem('gerili_invoice_items', JSON.stringify(appState.invoiceItems));
+      renderInvoicePreview();
+    }
+
+    function saveCurrentInvoice() {
+      const num = document.getElementById('inv-number')?.value.trim() || `FAC-${Date.now()}`;
+      const client = document.getElementById('inv-client-name')?.value.trim() || 'زبون عام';
+      const clientIds = document.getElementById('inv-client-ids')?.value.trim() || '';
+      const mode = document.getElementById('inv-payment-mode')?.value || 'cheque';
+      if (appState.invoiceItems.length === 0) {
+        showToast('أضف سطراً واحداً على الأقل قبل حفظ الفاتورة.');
+        return;
+      }
+      const existingIdx = appState.savedInvoices.findIndex(inv => inv.num === num);
+      const record = {
+        num,
+        client,
+        clientIds,
+        mode,
+        date: getLocalDateString(),
+        items: JSON.parse(JSON.stringify(appState.invoiceItems))
+      };
+      if (existingIdx >= 0) {
+        appState.savedInvoices[existingIdx] = record;
+      } else {
+        appState.savedInvoices.unshift(record);
+      }
+      localStorage.setItem('gerili_saved_invoices', JSON.stringify(appState.savedInvoices));
+      renderSavedInvoicesList();
+      showToast(`تم حفظ الفاتورة رقم ${num} في الأرشيف!`);
+    }
+
+    function loadSavedInvoice(idx) {
+      const inv = appState.savedInvoices[idx];
+      if (!inv) return;
+      document.getElementById('inv-number').value = inv.num;
+      document.getElementById('inv-client-name').value = inv.client;
+      document.getElementById('inv-client-ids').value = inv.clientIds || '';
+      document.getElementById('inv-payment-mode').value = inv.mode || 'cheque';
+      appState.invoiceItems = JSON.parse(JSON.stringify(inv.items || []));
+      localStorage.setItem('gerili_invoice_items', JSON.stringify(appState.invoiceItems));
+      renderInvoicePreview();
+      showToast(`تم استرجاع الفاتورة ${inv.num}.`);
+    }
+
+    function deleteSavedInvoice(idx) {
+      appState.savedInvoices.splice(idx, 1);
+      localStorage.setItem('gerili_saved_invoices', JSON.stringify(appState.savedInvoices));
+      renderSavedInvoicesList();
+      showToast('تم حذف الفاتورة من السجل.');
+    }
+
+    function resetNewInvoice() {
+      const nextNum = `FAC-${new Date().getFullYear()}-${String(appState.savedInvoices.length + 1).padStart(3, '0')}`;
+      document.getElementById('inv-number').value = nextNum;
+      document.getElementById('inv-client-name').value = '';
+      document.getElementById('inv-client-ids').value = '';
+      appState.invoiceItems = [];
+      localStorage.setItem('gerili_invoice_items', '[]');
+      renderInvoicePreview();
+    }
+
+    function renderSavedInvoicesList() {
+      const container = document.getElementById('saved-invoices-list');
+      const countEl = document.getElementById('saved-invoices-count');
+      const homeCountEl = document.getElementById('stat-inv-count');
+      if (countEl) countEl.textContent = appState.savedInvoices.length;
+      if (homeCountEl) homeCountEl.textContent = appState.savedInvoices.length;
+      if (!container) return;
+      if (appState.savedInvoices.length === 0) {
+        container.innerHTML = `<p class="text-[11px] text-slate-400">لا توجد فواتير محفوظة بعد.</p>`;
+        return;
+      }
+      container.innerHTML = appState.savedInvoices.map((inv, idx) => `
+        <div class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-[11px]">
+          <div>
+            <strong class="font-mono text-slate-900">${escapeHTML(inv.num)}</strong>
+            <span class="text-slate-500 block">${escapeHTML(inv.client)} • ${escapeHTML(inv.date)}</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="loadSavedInvoice(${idx})" class="text-indigo-400 font-bold hover:underline">فتح</button>
+            <button onclick="deleteSavedInvoice(${idx})" class="text-red-500 font-bold hover:underline">حذف</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderInvoicePreview() {
+      const num = document.getElementById('inv-number')?.value.trim() || 'FAC-2026-001';
+      const mode = document.getElementById('inv-payment-mode')?.value || 'cheque';
+      const client = document.getElementById('inv-client-name')?.value.trim() || '[اسم الزبون]';
+      const clientIds = document.getElementById('inv-client-ids')?.value.trim() || 'NIF: — | RC: —';
+
+      if (document.getElementById('inv-num-display')) document.getElementById('inv-num-display').textContent = 'N° ' + num;
+      if (document.getElementById('inv-date-display')) document.getElementById('inv-date-display').textContent = 'التاريخ: ' + getLocalDateString();
+      if (document.getElementById('inv-client-display')) document.getElementById('inv-client-display').textContent = client;
+      if (document.getElementById('inv-client-ids-display')) document.getElementById('inv-client-ids-display').textContent = clientIds;
+
+      let totalHt = 0;
+      const tbody = document.getElementById('inv-lines-body');
+      if (tbody) {
+        if (appState.invoiceItems.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="4" class="p-4 text-center text-slate-400 border border-slate-300">أضف سطراً أو خدمة من القائمة الجانبية لإظهار تفاصيل الفاتورة.</td></tr>`;
+        } else {
+          tbody.innerHTML = appState.invoiceItems.map((it, idx) => {
+            const lineTotal = it.qty * it.price;
+            totalHt += lineTotal;
+            return `
+              <tr>
+                <td class="p-2.5 border border-slate-300 font-bold flex items-center justify-between gap-2">
+                  <span>${escapeHTML(it.desc)}</span>
+                  <button onclick="removeInvoiceItem(${idx})" class="text-[10px] text-red-600 hover:underline print:hidden">حذف</button>
+                </td>
+                <td class="p-2.5 text-center border border-slate-300 font-mono">${it.qty}</td>
+                <td class="p-2.5 text-left border border-slate-300 font-mono">${it.price.toLocaleString()}</td>
+                <td class="p-2.5 text-left border border-slate-300 font-mono font-bold">${lineTotal.toLocaleString()}</td>
+              </tr>
+            `;
+          }).join('');
+        }
+      }
+
+      const tva = Math.round(totalHt * 0.19);
+      const timbre = mode === 'espece' ? Math.round((totalHt + tva) * 0.01) : 0;
+      const ttc = totalHt + tva + timbre;
+
+      const wordsEl = document.getElementById('inv-amount-words');
+      if (wordsEl) {
+        wordsEl.textContent = `أوقفت هذه الفاتورة عند المبلغ الإجمالي: ${ttc.toLocaleString('fr-DZ', { minimumFractionDigits: 2 })} دينار جزائري (TTC).`;
+      }
+
+      const totalsBox = document.getElementById('inv-totals-box');
+      if (totalsBox) {
+        totalsBox.innerHTML = `
+          <div class="flex justify-between"><span>Total HT:</span><strong class="font-mono">${totalHt.toLocaleString()} دج</strong></div>
+          <div class="flex justify-between"><span>TVA (19%):</span><strong class="font-mono">${tva.toLocaleString()} دج</strong></div>
+          ${timbre > 0 ? `<div class="flex justify-between text-amber-700"><span>Droit de Timbre (1%):</span><strong class="font-mono">${timbre.toLocaleString()} دج</strong></div>` : ''}
+          <div class="flex justify-between border-t border-slate-300 pt-1.5 text-sm font-black doc-themed-text"><span>Total TTC:</span><span class="font-mono">${ttc.toLocaleString()} دج</span></div>
+        `;
+      }
+      renderRealQR('inv-qr-box', `FACTURE|${num}|NIF:${appState.company.nif || '0'}|TTC:${ttc}`, 68);
+    }
+
+    function buildPointageUrl() {
+      const loc = window.location;
+      const isHttp = loc.protocol === 'http:' || loc.protocol === 'https:';
+      if (!isHttp || !loc.hostname || loc.hostname.includes('usercontent')) {
+        return '';
+      }
+      return `${loc.origin}${loc.pathname}?pointage_shop=1`;
+    }
+
+    function updateShopStickerUI() {
+      const pointageUrl = buildPointageUrl();
+      const payload = pointageUrl || `POINTAGE|${appState.company.name || 'GeriliDZ'}|NIF:${appState.company.nif || '0'}`;
+      renderRealQR('shop-sticker-qr', payload, 152);
+      renderRealQR('att-qr-box', payload, 56);
+      const monthInput = document.getElementById('att-report-month');
+      if (monthInput && !monthInput.value) {
+        monthInput.value = getLocalDateString().slice(0, 7);
+      }
+      renderMonthlyEmployeeSheet();
+    }
+
+    function renderMonthlyEmployeeSheet() {
+      const tbody = document.getElementById('attendance-logs-body');
+      if (!tbody) return;
+
+      const selectedMonth = document.getElementById('att-report-month')?.value || getLocalDateString().slice(0, 7);
+      const [yearStr, monthStr] = selectedMonth.split('-');
+      const year = Number(yearStr) || new Date().getFullYear();
+      const monthIndex = (Number(monthStr) || (new Date().getMonth() + 1)) - 1;
+      const daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
+
+      const logNames = appState.attendanceLogs.map(l => (l.name || '').trim()).filter(Boolean);
+      const candidates = Array.from(new Set([...appState.employees.map(e => (e.name || '').trim()), ...logNames])).filter(Boolean);
+      const empSel = document.getElementById('att-report-emp-select');
+      const targetName = (empSel?.value || candidates[0] || '').trim();
+
+      const subtitleEl = document.getElementById('att-emp-sheet-subtitle');
+      const nameEl = document.getElementById('att-sheet-emp-name');
+      const daysCountEl = document.getElementById('att-sheet-days-count');
+      const logsCountEl = document.getElementById('att-sheet-logs-count');
+
+      if (subtitleEl) subtitleEl.textContent = `ورقة الحضور الشهرية الفردية — الشهر: ${selectedMonth}`;
+      if (nameEl) nameEl.textContent = targetName || '—';
+
+      if (!targetName) {
+        if (daysCountEl) daysCountEl.textContent = '0 يوم';
+        if (logsCountEl) logsCountEl.textContent = '0';
+        tbody.innerHTML = `<tr><td colspan="5" class="p-4 text-center text-slate-400 border border-slate-300">لا يوجد موظف محدد بعد. سجّل الاسم واللقب في البوانتاج أو أضف موظفاً.</td></tr>`;
+        return;
+      }
+
+      const monthLogs = appState.attendanceLogs.filter(l => {
+        const sameName = (l.name || '').trim().toLowerCase() === targetName.toLowerCase();
+        const logDate = l.date || getLocalDateString();
+        return sameName && logDate.startsWith(selectedMonth);
+      });
+
+      let attendedDays = 0;
+      const rowsHtml = [];
+
+      for (let day = 1; day <= daysInMonth; day++) {
+        const dayStr = String(day).padStart(2, '0');
+        const fullDate = `${selectedMonth}-${dayStr}`;
+        const dayEntries = monthLogs.filter(l => (l.date || '') === fullDate);
+        const entryTime = dayEntries.find(e => String(e.action).includes('دخول'))?.time || '—';
+        const exitTime = dayEntries.find(e => String(e.action).includes('خروج'))?.time || '—';
+        const hasAttendance = dayEntries.length > 0;
+        if (hasAttendance) attendedDays++;
+
+        rowsHtml.push(`
+          <tr class="${hasAttendance ? 'bg-emerald-50/40' : ''}">
+            <td class="p-1.5 text-center border border-slate-300 font-mono font-bold">${fullDate}</td>
+            <td class="p-1.5 border border-slate-300 font-bold">${escapeHTML(targetName)}</td>
+            <td class="p-1.5 text-center border border-slate-300 font-mono text-emerald-700 font-bold">${escapeHTML(entryTime)}</td>
+            <td class="p-1.5 text-center border border-slate-300 font-mono text-rose-700 font-bold">${escapeHTML(exitTime)}</td>
+            <td class="p-1.5 text-center border border-slate-300">
+              ${hasAttendance
+                ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold">حاضر (${dayEntries.length})</span>`
+                : `<span class="text-slate-400">—</span>`}
+            </td>
+          </tr>
+        `);
+      }
+
+      if (daysCountEl) daysCountEl.textContent = `${attendedDays} يوم`;
+      if (logsCountEl) logsCountEl.textContent = `${monthLogs.length}`;
+      tbody.innerHTML = rowsHtml.join('');
+    }
+
+    function openWorkerCheckinScreen() {
+      renderEmployees();
+      document.getElementById('worker-checkin-modal')?.classList.remove('hidden');
+      const updateClock = () => {
+        const now = new Date();
+        const el = document.getElementById('worker-live-clock');
+        const dateEl = document.getElementById('worker-live-date');
+        if (el) el.textContent = now.toTimeString().slice(0, 8);
+        if (dateEl) dateEl.textContent = getLocalDateString(now);
+      };
+      updateClock();
+      clearInterval(window._workerClockTimer);
+      window._workerClockTimer = setInterval(updateClock, 1000);
+    }
+
+    function recordWorkerAttendance(action) {
+      const typedName = document.getElementById('worker-checkin-fullname')?.value.trim();
+      const finalName = typedName || (appState.employees[0]?.name || '');
+      if (!finalName) {
+        showToast('يرجى كتابة الاسم واللقب قبل تسجيل الحضور.');
+        return;
+      }
+
+      const now = new Date();
+      const nowDate = getLocalDateString(now);
+      const nowTime = now.toTimeString().slice(0, 5);
+      const nowMonth = nowDate.slice(0, 7);
+
+      appState.attendanceLogs.unshift({ name: finalName, action, date: nowDate, time: nowTime, status: 'تلقائي' });
+      localStorage.setItem('gerili_attendance', JSON.stringify(appState.attendanceLogs));
+
+      renderEmployees();
+      const monthInput = document.getElementById('att-report-month');
+      const empSel = document.getElementById('att-report-emp-select');
+      if (monthInput) monthInput.value = nowMonth;
+      if (empSel) empSel.value = finalName;
+      renderMonthlyEmployeeSheet();
+
+      const nameInput = document.getElementById('worker-checkin-fullname');
+      if (nameInput) nameInput.value = '';
+      document.getElementById('worker-checkin-modal')?.classList.add('hidden');
+      showToast(`تم تسجيل ${action} لـ ${finalName} تلقائياً في الساعة ${nowTime}!`);
+    }
+
+    function quickLegalAsk(questionText) {
+      const input = document.getElementById('legal-question-input');
+      if (input) {
+        input.value = questionText;
+        askLegalAdvisor();
+      }
+    }
+
+    function askLegalAdvisor() {
+      const input = document.getElementById('legal-question-input');
+      const q = input?.value.trim();
+      if (!q) return;
+      input.value = '';
+      appendLegalMessage('أنت', q, true);
+
+      const prefix = appState.gender === 'female' ? 'واش ختيتو العزيزة، ' : 'واش خويا العزيز، ';
+      const ql = q.toLowerCase();
+      let reply = '';
+
+      if (ql.includes('cdd') || ql.includes('محدد') || ql.includes('مشروع')) {
+        reply = prefix + 'حسب المادة 12 من قانون العمل 90-11، عقد العمل محدد المدة (CDD) للمشاريع والأشغال غير المتجددة أو الزيادة الموسمية قانوني 100% بشرط ذكر سبب العقد ورقم المشروع بوضوح، وتحديد المدة وفترة التجربة (30 يوماً) كتابياً، وإلا اعتُبر العقد غير محدد المدة (CDI) بقوة القانون.';
+      } else if (ql.includes('cdi') || ql.includes('غير محدد') || ql.includes('تجرب')) {
+        reply = prefix + 'حسب المادة 18 من القانون 90-11، يخضع العامل الجديد لفترة تجربة لا تتعدى 6 أشهر (ويمكن أن تصل إلى 12 شهراً لمناصب التأطير العالية). خلال فترة التجربة يحق لأي طرف إنهاء العقد دون إشعار مسبق أو تعويض.';
+      } else if (ql.includes('g50') || ql.includes('ضريب') || ql.includes('tva') || ql.includes('طابع') || ql.includes('فاتور')) {
+        reply = prefix + 'التصريح الجبائي الشهري G50 يُودع ويُدفع لدى قباضة الضرائب قبل يوم 20 من كل شهر، ويشمل IRG الرواتب، صافي TVA (19% المحصّلة ناقص القابلة للاسترجاع)، وحقوق الطابع (1% على المبيعات النقدية). وفي الفواتير يجب إدراج NIF و RC ورقم المادة الجبائية (Article) إجبارياً.';
+      } else if (ql.includes('فصل') || ql.includes('إعذار') || ql.includes('طرد') || ql.includes('73') || ql.includes('تأديب')) {
+        reply = prefix + 'حسب المادة 73 من القانون 90-11، لتفادي حكم الفصل التعسفي أمام المحكمة الاجتماعية: 1) أرسل إعذارين رسميين (Mise en Demeure) في حالة الغياب غير المبرر، 2) استدعِ العامل كتابياً للمجلس التأديبي قبل 48 ساعة على الأقل، 3) حرّر محضر الاجتماع وبلّغه بقرار الفصل كتابياً.';
+      } else if (ql.includes('عطل') || ql.includes('congé') || ql.includes('راحة')) {
+        reply = prefix + 'حسب المواد 39 إلى 41 من القانون 90-11، يستفيد كل عامل من عطلة سنوية مدفوعة الأجر تُحسب بمعدل يومين ونصف (2.5 يوم) عن كل شهر عمل فعلي، أي 30 يوماً تقويمياً كاملة في السنة.';
+      } else if (ql.includes('أجر') || ql.includes('snmg') || ql.includes('راتب') || ql.includes('irg')) {
+        reply = prefix + 'الأجر الوطني الأدنى المضمون (SNMG) في الجزائر هو 20,000 دج شهرياً، ويُمنع دفع أجر قاعدي أقل منه. كما أن الأجور الخاضعة للضريبة التي لا تتجاوز 30,000 دج معفاة كلياً من ضريبة IRG.';
+      } else if (ql.includes('cnas') || ql.includes('تأمين') || ql.includes('ضمان')) {
+        reply = prefix + 'التصريح بالعامل لدى الضمان الاجتماعي (CNAS) إجباري خلال 10 أيام من بداية العمل؛ تُقتطع 9% من الأجر الخاضع للاشتراك (Cotisable) من العامل ويدفع صاحب العمل حصة 26%.';
+      } else {
+        reply = prefix + 'سؤال وجيه! في القانون الجزائري 90-11: أي علاقة عمل يجب أن تُوثّق بعقد مكتوب، تصريح CNAS خلال 10 أيام، كشف راتب شهري مفصّل، واحترام الإجراءات التأديبية قبل أي عقوبة. تقدر تسقسيني بالتفصيل على أي حالة عندك في المحل أو الشركة!';
+      }
+
+      setTimeout(() => appendLegalMessage('المستشار القانوني Gérili.dz', reply, false), 220);
+    }
+
+    function appendLegalMessage(sender, text, isUser) {
+      const box = document.getElementById('legal-chat-box');
+      if (!box) return;
+      const div = document.createElement('div');
+      div.className = isUser
+        ? 'bg-red-600 text-white p-3 rounded-2xl mr-8 shadow-sm'
+        : 'bg-white border border-slate-200 p-3 rounded-2xl ml-8 shadow-sm';
+      div.innerHTML = `<p class="font-extrabold mb-1 ${isUser ? 'text-amber-200' : 'text-red-500'}">${escapeHTML(sender)}:</p><p>${escapeHTML(text)}</p>`;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function runContractAudit() {
+      const txt = document.getElementById('audit-contract-text')?.value.trim();
+      const box = document.getElementById('audit-result-box');
+      if (!txt || !box) {
+        showToast('الصق نص العقد أولاً لتدقيقه.');
+        return;
+      }
+      const findings = [];
+      if (!txt.includes('90-11') && !txt.includes('90/11')) findings.push('⚠️ لم يتم ذكر المرجع القانوني (القانون 90-11 المتعلق بعلاقات العمل).');
+      if (!txt.includes('تجربة') && !txt.includes('essai')) findings.push('⚠️ يفضل تحديد مدة الفترة التجريبية بوضوح (مثال: 30 يوماً أو 6 أشهر).');
+      if (!txt.includes('أجر') && !txt.includes('salaire')) findings.push('⚠️ يجب تحديد الأجر القاعدي بوضوح وبما لا يقل عن SNMG (20,000 دج).');
+
+      box.classList.remove('hidden');
+      if (findings.length === 0) {
+        box.className = 'rounded-2xl p-4 text-xs space-y-1.5 border bg-emerald-500/15 border-emerald-500/40 text-emerald-400';
+        box.innerHTML = '<strong>✓ العقد سليم ومطابق مبدئياً لقانون العمل الجزائري 90-11!</strong>';
+      } else {
+        box.className = 'rounded-2xl p-4 text-xs space-y-1.5 border bg-amber-50 border-amber-300 text-amber-950';
+        box.innerHTML = `<strong>نتيجة التدقيق القانوني (${findings.length} ملاحظات):</strong>` + findings.map(f => `<p>${f}</p>`).join('');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        if (localStorage.getItem('gerili_dark_mode') === '1') {
+          document.body.classList.add('dark-mode');
+          document.getElementById('theme-icon-moon')?.classList.add('hidden');
+          document.getElementById('theme-icon-sun')?.classList.remove('hidden');
+          const lbl = document.getElementById('theme-label-text');
+          if (lbl) lbl.textContent = 'نهاري';
+        }
+
+        applyDocumentThemeToDOM();
+
+        document.getElementById('comp-name').value = appState.company.name || '';
+        document.getElementById('comp-manager').value = appState.company.manager || '';
+        document.getElementById('comp-address').value = appState.company.address || '';
+        document.getElementById('comp-rc').value = appState.company.rc || '';
+        document.getElementById('comp-nif').value = appState.company.nif || '';
+        document.getElementById('comp-art').value = appState.company.art || '';
+        document.getElementById('comp-nis').value = appState.company.nis || '';
+        if (document.getElementById('comp-phone')) document.getElementById('comp-phone').value = appState.company.phone || '';
+        if (document.getElementById('comp-rib')) document.getElementById('comp-rib').value = appState.company.rib || '';
+        document.getElementById('doc-date').value = getLocalDateString();
+
+        updateCloudStatusUI();
+        applyAllCompanyLogos();
+        renderServiceCards();
+        renderEmployees();
+        renderSavedInvoicesList();
+        syncCompanyIdentity();
+        loadEmployeeToPayroll();
+        updateShopStickerUI();
+
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('pointage_shop') === '1') {
+          switchTab('tab-attendance');
+          openWorkerCheckinScreen();
+        } else if (params.get('verify_doc')) {
+          openQrVerifyFromCurrentDoc();
+        }
+
+        if (window.lucide) window.lucide.createIcons();
+      } catch (err) {
+        console.error('Gerili init error:', err);
+      }
+    });
+  </script>
+</body>
+</html>
