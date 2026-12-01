@@ -1382,8 +1382,8 @@
     const appState = {
       lang: 'ar',
       gender: 'male',
-      apiBaseUrl: localStorage.getItem('gerili_api_base_url') || '',
-      googleClientId: localStorage.getItem('gerili_google_client_id') || '',
+      apiBaseUrl: localStorage.getItem('gerili_api_base_url') || 'https://osxylszebibcdnkfhrgw.supabase.co',
+      googleClientId: localStorage.getItem('gerili_google_client_id') || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9zeHlsc3plYmliY2Rua2Zocmd3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxNjE5NzYsImV4cCI6MjExMTczNzk3Nn0.R_CQDD41cT41QatUDRwq6FXGegMliTPazu_bfC1PitU',
       verifiedSessionToken: sessionStorage.getItem('gerili_verified_token') || '',
       verifiedPlanName: sessionStorage.getItem('gerili_verified_plan') || '',
       docTheme: safeJsonParse(localStorage.getItem('gerili_doc_theme'), {
