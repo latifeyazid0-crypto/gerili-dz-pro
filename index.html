@@ -227,7 +227,7 @@
 
   <!-- ==================== الشريط العلوي الاحترافي ==================== -->
   <header class="sticky top-0 z-40 bg-slate-950 text-white border-b border-slate-800 shadow-lg">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 min-h-16 flex flex-wrap items-center justify-between gap-2.5">
       <div onclick="switchTab('tab-home')" title="العودة إلى الرئيسية" class="flex items-center gap-3 cursor-pointer select-none group">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-rose-800 flex items-center justify-center font-black text-xl shadow-md shadow-red-900/40 group-hover:scale-105 transition">
           G
@@ -422,9 +422,9 @@
               يتم التحقق من التراخيص والدفع عبر واجهة الخادم الخلفي (<code>Backend Verification API</code>) لضمان الأمان وعدم التلاعب.
             </p>
           </div>
-          <div class="flex items-center gap-2 bg-slate-100 p-2 rounded-2xl border border-slate-200">
-            <input type="text" id="activation-code-input" placeholder="مفتاح الترخيص السحابي (License Key)" class="px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold uppercase w-60 focus:outline-none" />
-            <button onclick="verifyLicenseWithServer()" id="btn-verify-license" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition">تحقق عبر الخادم</button>
+          <div class="flex flex-wrap items-center gap-2 bg-slate-100 p-2 rounded-2xl border border-slate-200 w-full sm:w-auto">
+            <input type="text" id="activation-code-input" placeholder="مفتاح الترخيص السحابي (License Key)" class="px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold uppercase w-full sm:w-60 focus:outline-none" />
+            <button onclick="verifyLicenseWithServer()" id="btn-verify-license" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition w-full sm:w-auto">تحقق عبر الخادم</button>
           </div>
         </div>
 
@@ -1219,7 +1219,7 @@
             <p class="text-[11px] text-slate-500">اختر الخدمة أو النافذة للانتقال إليها مباشرة</p>
           </div>
         </div>
-        <button onclick="closeServicesLauncher()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
+        <button onclick="closeServicesLauncher()" aria-label="إغلاق" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
       </div>
       <div id="launcher-cards-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
     </div>
@@ -1413,7 +1413,7 @@
     };
 
     const SERVICES_CATALOG = [
-      { id: 'tab-plans', icon: 'building-2', color: 'text-slate-800 dark:text-slate-200 bg-slate-100', ar: 'هوية الشركة واللوغو والترخيص', fr: 'Identité Entreprise & Licence', en: 'Company Profile & License', descAr: 'إدراج اسم الشركة، Logo، RC، NIF، والربط بالخادم', descFr: 'Logo, RC, NIF, Article et vérification serveur', descEn: 'Company logo, RC, NIF, tax IDs & server sync' },
+      { id: 'tab-plans', icon: 'building-2', color: 'text-rose-600 bg-rose-50', ar: 'هوية الشركة واللوغو والترخيص', fr: 'Identité Entreprise & Licence', en: 'Company Profile & License', descAr: 'إدراج اسم الشركة، Logo، RC، NIF، والربط بالخادم', descFr: 'Logo, RC, NIF, Article et vérification serveur', descEn: 'Company logo, RC, NIF, tax IDs & server sync' },
       { id: 'tab-docs', icon: 'file-signature', color: 'text-red-500 bg-red-50', ar: 'العقود والوثائق (15 نموذجاً)', fr: 'Contrats & Actes (15 Modèles)', en: 'Contracts & Docs (15 Models)', descAr: 'عقد عمل المشاريع 12 مادة، CDD/CDI، وتخصيص الألوان', descFr: 'CDD Chantier 12 articles, CDI, couleurs & cadres', descEn: 'Project CDD 12 articles, CDI & custom colors' },
       { id: 'tab-employees', icon: 'users', color: 'text-sky-500 bg-sky-50', ar: 'قاعدة بيانات العمال الشاملة', fr: 'Base de Données Employés', en: 'Full Employees Directory', descAr: 'تسجيل العمال بالهوية، الميلاد، CNAS، والرواتب', descFr: 'Identité complète, CNAS, contrats et salaires', descEn: 'Full staff records, CNAS IDs & salaries' },
       { id: 'tab-payroll', icon: 'calculator', color: 'text-emerald-500 bg-emerald-50', ar: 'كشوف الرواتب CNAS/IRG', fr: 'Bulletins de Paie CNAS', en: 'Payslips CNAS / IRG', descAr: 'حساب آلي للاقتطاعات والضريبة بصيغة A4', descFr: 'Calcul automatique CNAS, IEP et IRG A4', descEn: 'Auto calculation for CNAS & IRG A4' },
@@ -1492,7 +1492,7 @@
         const title = lang === 'fr' ? s.fr : lang === 'en' ? s.en : s.ar;
         const desc = lang === 'fr' ? s.descFr : lang === 'en' ? s.descEn : s.descAr;
         return `
-          <button onclick="switchTab('${s.id}'); closeServicesLauncher();" class="glass-card rounded-2xl p-4 text-right hover:border-red-500 hover:-translate-y-0.5 transition flex flex-col justify-between gap-3 group">
+          <button onclick="switchTab('${s.id}'); closeServicesLauncher();" class="glass-card rounded-2xl p-4 text-start hover:border-red-500 hover:-translate-y-0.5 transition flex flex-col justify-between gap-3 group">
             <div class="flex items-center justify-between">
               <div class="w-10 h-10 rounded-xl service-icon-badge ${s.color} flex items-center justify-center"><i data-lucide="${s.icon}" class="w-5 h-5"></i></div>
               <i data-lucide="arrow-up-left" class="w-4 h-4 text-slate-400 group-hover:text-red-500 transition"></i>
@@ -1601,6 +1601,14 @@
       if (document.getElementById('hero-subtitle')) document.getElementById('hero-subtitle').textContent = dict.hero_subtitle;
 
       renderServiceCards();
+      const activeTab = document.querySelector('.app-tab:not(.hidden)');
+      if (activeTab && activeTab.id !== 'tab-home') {
+        const svc = SERVICES_CATALOG.find(s => s.id === activeTab.id);
+        const crumbTitle = document.getElementById('breadcrumb-current-title');
+        if (crumbTitle && svc) {
+          crumbTitle.textContent = lang === 'fr' ? svc.fr : lang === 'en' ? svc.en : svc.ar;
+        }
+      }
       renderDocumentPreview();
       calculatePayroll();
       calculateG50();
